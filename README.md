@@ -46,13 +46,14 @@ Model: `lifelines` CoxPHFitter on follow-up time with treatment, age, and cancer
 as covariates.
 <img width="419" height="340" alt="image" src="https://github.com/user-attachments/assets/cdff9fa5-ce18-45d1-acfd-93fd5692f59f" />
 
-### Headline results
-
-<!-- Fill these in with your own output -->
-- Median follow-up: `<X>` months
-- 12-month survival, arm A vs arm B: `<X>%` vs `<Y>%`
-- Hazard ratio (arm B vs arm A): `<HR>` (95% CI `<lo>–<hi>`, p = `<p>`)
-
+### Headline Results
+- **Median follow-up:** ~3.7 months (16.3 weeks).
+- **12-month event-free probability:** Chemotherapy (arm A) 9.4% vs Immunotherapy (arm B) 43.3%.
+- **Hazard Ratio (Immunotherapy vs Chemotherapy):** 0.56 (95% CI 0.46–0.69, p < 0.005). *(Immunotherapy is associated with a 44% lower risk of a severe alert compared to chemotherapy).*
+- **Hazard Ratio (Oral therapy vs Chemotherapy):** 0.48 (95% CI 0.37–0.63, p < 0.005).
+- **Hazard Ratio (Targeted therapy vs Chemotherapy):** 0.67 (95% CI 0.54–0.83, p < 0.005).
+- **Age:** HR 1.01 per year (p = 0.01).
+- **Note:** Sex and cancer type were not statistically significant. The data is synthetic and generated for demonstration purposes.
 ---
 
 ## Dashboard
