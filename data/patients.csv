@@ -1,0 +1,1501 @@
+patient_id,age,sex,cancer_type,treatment_type,hospital_id,enrol_date,country
+1,66,M,Lung,Chemotherapy,11,2025-07-08,IT
+2,50,F,Hematology,Chemotherapy,12,2025-07-22,FR
+3,72,F,Prostate,Oral therapy,20,2026-03-02,ES
+4,74,F,Lung,Immunotherapy,1,2025-06-26,BE
+5,39,F,Prostate,Chemotherapy,19,2025-02-10,FR
+6,47,F,Hematology,Chemotherapy,20,2026-01-21,FR
+7,64,F,Lung,Oral therapy,21,2025-12-24,FR
+8,59,M,Colorectal,Chemotherapy,25,2025-11-11,FR
+9,62,F,Hematology,Targeted therapy,20,2025-03-19,FR
+10,52,F,Breast,Chemotherapy,14,2025-12-08,FR
+11,73,F,Hematology,Chemotherapy,12,2025-04-18,IT
+12,72,F,Breast,Targeted therapy,10,2025-10-27,ES
+13,63,F,Colorectal,Chemotherapy,21,2025-10-02,FR
+14,76,F,Prostate,Targeted therapy,10,2026-02-22,FR
+15,68,F,Colorectal,Chemotherapy,15,2026-06-12,ES
+16,52,M,Lung,Targeted therapy,3,2025-04-13,IT
+17,67,M,Colorectal,Targeted therapy,8,2025-03-03,FR
+18,51,F,Breast,Targeted therapy,7,2025-10-28,FR
+19,73,M,Lung,Chemotherapy,11,2026-05-30,PT
+20,62,M,Lung,Targeted therapy,13,2025-03-27,IT
+21,60,M,Colorectal,Oral therapy,18,2025-09-21,IT
+22,54,M,Lung,Chemotherapy,11,2025-08-08,FR
+23,77,M,Lung,Chemotherapy,4,2025-06-21,FR
+24,61,M,Hematology,Targeted therapy,14,2025-12-25,FR
+25,57,M,Lung,Chemotherapy,2,2025-06-09,FR
+26,58,F,Lung,Targeted therapy,22,2025-09-24,IT
+27,69,F,Lung,Targeted therapy,20,2026-04-02,FR
+28,67,F,Breast,Chemotherapy,6,2025-07-24,ES
+29,67,F,Prostate,Immunotherapy,7,2025-01-12,IT
+30,68,F,Lung,Immunotherapy,1,2026-04-23,BE
+31,88,F,Breast,Chemotherapy,10,2025-05-29,ES
+32,58,M,Hematology,Oral therapy,1,2026-02-22,IT
+33,56,M,Prostate,Chemotherapy,24,2026-02-16,FR
+34,53,M,Prostate,Chemotherapy,4,2025-10-12,FR
+35,70,F,Hematology,Targeted therapy,17,2025-02-17,FR
+36,76,F,Hematology,Chemotherapy,15,2026-05-29,BE
+37,61,M,Lung,Targeted therapy,6,2026-01-03,IT
+38,52,M,Colorectal,Chemotherapy,21,2025-08-18,FR
+39,53,M,Colorectal,Immunotherapy,3,2026-04-07,FR
+40,70,M,Lung,Chemotherapy,23,2026-03-02,FR
+41,71,M,Lung,Targeted therapy,19,2026-02-15,FR
+42,69,F,Breast,Targeted therapy,16,2025-04-01,PT
+43,55,F,Colorectal,Targeted therapy,22,2025-12-08,FR
+44,65,F,Prostate,Oral therapy,11,2025-06-04,ES
+45,64,M,Prostate,Targeted therapy,8,2025-02-12,FR
+46,65,M,Lung,Targeted therapy,4,2025-07-02,FR
+47,73,F,Breast,Immunotherapy,24,2025-02-26,FR
+48,65,M,Lung,Oral therapy,11,2025-02-27,BE
+49,71,F,Colorectal,Immunotherapy,21,2026-01-28,ES
+50,63,F,Hematology,Oral therapy,9,2025-09-28,FR
+51,66,F,Hematology,Chemotherapy,24,2025-08-03,FR
+52,70,F,Hematology,Immunotherapy,22,2025-04-14,IT
+53,45,M,Hematology,Targeted therapy,8,2026-02-21,PT
+54,59,F,Hematology,Chemotherapy,13,2025-12-09,PT
+55,57,M,Lung,Chemotherapy,20,2025-11-13,ES
+56,55,M,Lung,Oral therapy,6,2025-04-13,IT
+57,59,F,Breast,Immunotherapy,1,2025-03-08,FR
+58,80,F,Lung,Chemotherapy,8,2025-03-08,ES
+59,52,M,Lung,Chemotherapy,15,2025-01-14,FR
+60,74,F,Breast,Chemotherapy,4,2026-06-08,FR
+61,42,M,Hematology,Immunotherapy,9,2025-07-18,BE
+62,58,F,Breast,Oral therapy,23,2025-12-22,BE
+63,64,M,Hematology,Oral therapy,2,2026-06-15,FR
+64,70,M,Prostate,Targeted therapy,2,2026-05-21,FR
+65,71,F,Colorectal,Targeted therapy,11,2025-06-23,IT
+66,72,F,Colorectal,Chemotherapy,1,2025-09-22,BE
+67,58,M,Lung,Oral therapy,1,2025-09-08,ES
+68,57,F,Colorectal,Chemotherapy,5,2025-01-19,FR
+69,73,F,Breast,Chemotherapy,3,2026-02-19,FR
+70,60,F,Hematology,Oral therapy,21,2025-11-07,IT
+71,47,F,Lung,Oral therapy,4,2025-07-20,ES
+72,49,M,Lung,Chemotherapy,14,2025-10-29,ES
+73,51,M,Prostate,Targeted therapy,18,2026-02-02,ES
+74,68,F,Colorectal,Immunotherapy,16,2025-01-09,FR
+75,64,M,Lung,Chemotherapy,17,2025-12-15,FR
+76,71,F,Colorectal,Chemotherapy,9,2026-04-11,PT
+77,57,F,Breast,Chemotherapy,23,2026-01-28,FR
+78,64,M,Colorectal,Immunotherapy,2,2025-12-01,ES
+79,70,M,Lung,Immunotherapy,3,2025-02-18,ES
+80,59,F,Breast,Immunotherapy,22,2026-02-07,PT
+81,68,F,Breast,Chemotherapy,2,2026-02-10,FR
+82,55,F,Lung,Oral therapy,5,2025-09-24,ES
+83,58,M,Lung,Immunotherapy,5,2025-11-11,FR
+84,58,F,Lung,Oral therapy,1,2025-11-30,FR
+85,48,F,Breast,Chemotherapy,3,2025-03-07,FR
+86,68,M,Lung,Immunotherapy,15,2025-05-20,FR
+87,57,F,Colorectal,Targeted therapy,17,2026-03-04,IT
+88,63,F,Breast,Chemotherapy,3,2026-06-10,IT
+89,68,F,Colorectal,Chemotherapy,24,2025-05-26,FR
+90,68,F,Hematology,Chemotherapy,3,2025-08-05,PT
+91,70,F,Lung,Chemotherapy,18,2026-05-10,FR
+92,61,M,Hematology,Immunotherapy,21,2025-03-29,ES
+93,57,M,Lung,Chemotherapy,14,2025-05-22,IT
+94,62,M,Lung,Chemotherapy,13,2025-01-31,FR
+95,42,M,Prostate,Immunotherapy,3,2025-05-07,FR
+96,45,F,Prostate,Chemotherapy,7,2025-12-10,FR
+97,47,F,Prostate,Chemotherapy,22,2025-07-08,FR
+98,51,M,Lung,Targeted therapy,9,2026-06-16,IT
+99,67,F,Prostate,Chemotherapy,1,2026-04-27,FR
+100,52,M,Lung,Chemotherapy,19,2026-04-29,FR
+101,58,M,Lung,Chemotherapy,18,2026-01-28,FR
+102,78,F,Breast,Chemotherapy,2,2026-01-15,IT
+103,58,F,Hematology,Immunotherapy,2,2025-10-03,FR
+104,71,F,Breast,Chemotherapy,3,2026-06-19,ES
+105,51,F,Prostate,Chemotherapy,2,2025-02-21,ES
+106,60,F,Colorectal,Oral therapy,16,2026-01-26,FR
+107,51,F,Prostate,Oral therapy,4,2025-03-17,FR
+108,58,M,Prostate,Chemotherapy,16,2025-07-03,FR
+109,73,M,Hematology,Chemotherapy,5,2025-05-19,FR
+110,42,M,Lung,Immunotherapy,25,2025-11-21,ES
+111,68,F,Breast,Targeted therapy,19,2026-03-02,PT
+112,65,F,Colorectal,Targeted therapy,10,2025-02-13,FR
+113,55,F,Lung,Chemotherapy,11,2025-11-21,FR
+114,45,F,Breast,Chemotherapy,2,2025-04-30,FR
+115,63,M,Lung,Immunotherapy,2,2025-02-11,FR
+116,56,F,Lung,Oral therapy,14,2025-08-14,ES
+117,65,F,Breast,Oral therapy,1,2025-11-10,ES
+118,63,M,Lung,Chemotherapy,16,2025-04-19,ES
+119,82,F,Hematology,Immunotherapy,10,2025-07-30,FR
+120,60,F,Lung,Chemotherapy,4,2026-05-30,FR
+121,50,F,Hematology,Targeted therapy,14,2025-07-07,FR
+122,65,M,Hematology,Oral therapy,14,2026-06-22,BE
+123,65,M,Lung,Immunotherapy,19,2026-03-27,ES
+124,79,F,Prostate,Chemotherapy,5,2025-07-20,IT
+125,73,M,Colorectal,Immunotherapy,14,2025-11-08,FR
+126,67,M,Colorectal,Immunotherapy,22,2026-01-18,FR
+127,80,M,Lung,Targeted therapy,7,2025-09-08,ES
+128,48,F,Breast,Chemotherapy,21,2025-08-09,FR
+129,55,F,Breast,Oral therapy,19,2025-06-28,ES
+130,51,M,Colorectal,Chemotherapy,11,2025-03-17,FR
+131,58,F,Hematology,Chemotherapy,23,2025-01-14,BE
+132,46,M,Colorectal,Chemotherapy,25,2025-07-01,FR
+133,70,M,Prostate,Chemotherapy,6,2026-03-06,IT
+134,60,F,Hematology,Chemotherapy,25,2025-05-07,FR
+135,45,M,Colorectal,Targeted therapy,1,2025-04-08,FR
+136,50,M,Lung,Chemotherapy,4,2025-06-27,FR
+137,66,M,Hematology,Chemotherapy,2,2025-11-20,FR
+138,73,F,Lung,Chemotherapy,10,2025-04-27,BE
+139,86,M,Lung,Chemotherapy,24,2025-04-30,IT
+140,92,F,Colorectal,Oral therapy,16,2025-03-02,BE
+141,67,M,Hematology,Oral therapy,16,2025-06-29,BE
+142,51,M,Lung,Chemotherapy,3,2025-04-28,ES
+143,37,M,Lung,Targeted therapy,13,2026-03-25,FR
+144,66,F,Breast,Targeted therapy,10,2026-05-05,PT
+145,53,F,Breast,Oral therapy,12,2025-07-20,FR
+146,58,F,Breast,Chemotherapy,7,2025-02-16,PT
+147,55,F,Prostate,Chemotherapy,6,2025-02-17,FR
+148,61,F,Hematology,Immunotherapy,24,2025-06-25,ES
+149,75,M,Lung,Oral therapy,14,2025-09-08,FR
+150,64,F,Breast,Targeted therapy,11,2025-10-13,FR
+151,61,M,Lung,Immunotherapy,2,2025-06-14,FR
+152,50,M,Lung,Chemotherapy,20,2025-07-11,FR
+153,42,F,Colorectal,Targeted therapy,12,2025-06-03,FR
+154,57,M,Colorectal,Oral therapy,10,2025-10-07,FR
+155,62,M,Colorectal,Chemotherapy,17,2026-01-12,FR
+156,84,F,Lung,Targeted therapy,4,2025-01-24,FR
+157,64,F,Colorectal,Immunotherapy,14,2025-09-16,FR
+158,74,M,Lung,Immunotherapy,22,2025-12-17,PT
+159,57,M,Lung,Immunotherapy,12,2025-12-30,FR
+160,48,M,Hematology,Targeted therapy,1,2025-11-01,FR
+161,51,M,Prostate,Oral therapy,6,2025-10-11,FR
+162,54,M,Hematology,Immunotherapy,2,2026-01-03,FR
+163,88,F,Hematology,Chemotherapy,13,2025-07-24,FR
+164,53,M,Colorectal,Chemotherapy,10,2025-11-03,ES
+165,73,F,Hematology,Chemotherapy,4,2025-06-22,FR
+166,52,M,Lung,Chemotherapy,18,2025-08-25,FR
+167,74,F,Breast,Chemotherapy,5,2025-03-09,FR
+168,67,F,Breast,Immunotherapy,9,2025-07-09,FR
+169,61,M,Lung,Chemotherapy,25,2025-03-18,FR
+170,62,F,Breast,Chemotherapy,2,2025-05-03,ES
+171,55,M,Lung,Targeted therapy,7,2025-08-15,FR
+172,68,F,Prostate,Chemotherapy,8,2025-09-28,ES
+173,57,M,Prostate,Immunotherapy,13,2026-05-24,FR
+174,48,M,Colorectal,Oral therapy,7,2025-01-15,FR
+175,47,F,Breast,Immunotherapy,25,2026-05-01,FR
+176,65,M,Prostate,Chemotherapy,1,2025-06-27,FR
+177,81,F,Lung,Chemotherapy,24,2026-01-27,FR
+178,64,M,Lung,Immunotherapy,14,2026-01-02,PT
+179,61,M,Lung,Immunotherapy,1,2026-06-09,ES
+180,66,M,Lung,Chemotherapy,3,2025-02-28,FR
+181,78,F,Breast,Immunotherapy,3,2026-06-07,FR
+182,65,F,Prostate,Immunotherapy,8,2025-02-03,PT
+183,58,M,Prostate,Chemotherapy,9,2026-04-19,FR
+184,76,M,Colorectal,Immunotherapy,17,2025-12-19,FR
+185,68,F,Breast,Chemotherapy,8,2025-09-18,PT
+186,81,F,Prostate,Chemotherapy,19,2025-08-03,FR
+187,65,F,Colorectal,Targeted therapy,8,2025-02-20,FR
+188,48,M,Lung,Chemotherapy,7,2026-03-09,FR
+189,46,F,Colorectal,Immunotherapy,7,2026-01-29,ES
+190,82,F,Lung,Immunotherapy,9,2026-05-22,FR
+191,83,M,Lung,Chemotherapy,21,2026-01-30,ES
+192,60,F,Breast,Oral therapy,7,2026-06-01,FR
+193,58,M,Colorectal,Chemotherapy,7,2026-04-24,FR
+194,80,F,Breast,Chemotherapy,24,2025-08-18,FR
+195,49,M,Lung,Oral therapy,17,2026-01-16,PT
+196,52,M,Lung,Targeted therapy,5,2025-05-23,FR
+197,70,M,Hematology,Targeted therapy,22,2026-03-06,ES
+198,58,F,Breast,Chemotherapy,5,2025-11-25,FR
+199,62,F,Lung,Chemotherapy,5,2025-08-26,FR
+200,61,M,Lung,Immunotherapy,12,2025-12-06,FR
+201,67,F,Hematology,Chemotherapy,18,2025-05-30,FR
+202,79,F,Colorectal,Chemotherapy,5,2025-12-03,FR
+203,64,F,Hematology,Targeted therapy,19,2025-09-14,PT
+204,70,M,Lung,Chemotherapy,4,2025-06-23,IT
+205,38,M,Lung,Chemotherapy,20,2026-06-11,ES
+206,62,M,Colorectal,Chemotherapy,3,2025-02-04,FR
+207,52,M,Lung,Immunotherapy,12,2026-02-14,FR
+208,48,F,Prostate,Immunotherapy,17,2025-04-24,ES
+209,52,F,Hematology,Oral therapy,7,2025-05-01,FR
+210,58,F,Lung,Chemotherapy,16,2025-03-25,PT
+211,73,M,Hematology,Chemotherapy,18,2025-02-25,PT
+212,47,F,Colorectal,Immunotherapy,17,2025-03-08,FR
+213,63,M,Lung,Chemotherapy,10,2026-03-26,IT
+214,57,M,Lung,Immunotherapy,20,2026-05-16,PT
+215,59,F,Breast,Oral therapy,19,2025-11-12,FR
+216,75,M,Prostate,Immunotherapy,9,2025-01-08,IT
+217,69,F,Breast,Immunotherapy,19,2026-04-12,FR
+218,79,M,Lung,Oral therapy,23,2025-11-22,FR
+219,61,M,Colorectal,Chemotherapy,21,2025-10-09,FR
+220,54,M,Lung,Oral therapy,19,2026-05-27,FR
+221,60,F,Breast,Immunotherapy,20,2025-08-10,FR
+222,65,F,Colorectal,Immunotherapy,21,2025-07-14,IT
+223,65,F,Breast,Oral therapy,8,2026-02-26,FR
+224,49,F,Lung,Immunotherapy,19,2025-10-12,FR
+225,64,F,Lung,Immunotherapy,5,2026-01-23,ES
+226,65,F,Breast,Chemotherapy,9,2026-01-11,FR
+227,92,M,Lung,Targeted therapy,24,2026-03-30,ES
+228,85,F,Prostate,Immunotherapy,8,2025-06-21,FR
+229,52,F,Hematology,Chemotherapy,22,2025-02-08,BE
+230,59,M,Lung,Targeted therapy,11,2025-09-15,ES
+231,45,M,Hematology,Immunotherapy,6,2025-12-16,FR
+232,55,M,Colorectal,Chemotherapy,3,2026-03-18,FR
+233,66,M,Colorectal,Chemotherapy,14,2025-05-25,FR
+234,77,M,Prostate,Immunotherapy,12,2026-02-07,BE
+235,54,M,Prostate,Chemotherapy,13,2026-03-26,ES
+236,55,F,Prostate,Chemotherapy,2,2026-03-13,FR
+237,37,M,Lung,Immunotherapy,7,2026-03-13,FR
+238,61,F,Colorectal,Chemotherapy,1,2026-06-18,PT
+239,50,F,Lung,Chemotherapy,8,2025-12-24,FR
+240,56,F,Breast,Targeted therapy,24,2025-07-19,ES
+241,52,F,Colorectal,Chemotherapy,4,2025-08-24,ES
+242,61,M,Lung,Oral therapy,18,2026-02-08,FR
+243,41,F,Breast,Oral therapy,1,2025-05-08,FR
+244,45,F,Breast,Immunotherapy,15,2025-11-22,FR
+245,88,F,Breast,Oral therapy,24,2025-11-06,FR
+246,47,M,Colorectal,Oral therapy,9,2025-12-26,BE
+247,49,F,Colorectal,Chemotherapy,5,2025-08-16,ES
+248,85,M,Lung,Targeted therapy,15,2026-02-04,PT
+249,92,M,Lung,Chemotherapy,7,2025-02-08,FR
+250,48,F,Lung,Targeted therapy,23,2026-02-09,FR
+251,58,M,Lung,Immunotherapy,22,2026-03-15,ES
+252,67,F,Prostate,Chemotherapy,17,2026-04-24,FR
+253,83,F,Colorectal,Chemotherapy,16,2026-05-14,FR
+254,51,M,Lung,Oral therapy,16,2025-07-08,FR
+255,60,M,Lung,Chemotherapy,19,2025-01-26,ES
+256,72,F,Hematology,Chemotherapy,12,2025-12-19,ES
+257,68,M,Prostate,Chemotherapy,25,2025-02-18,FR
+258,58,F,Lung,Immunotherapy,9,2025-06-01,PT
+259,61,M,Lung,Targeted therapy,1,2026-01-15,FR
+260,46,M,Lung,Targeted therapy,18,2025-11-18,FR
+261,60,M,Hematology,Immunotherapy,17,2025-11-24,FR
+262,59,M,Lung,Chemotherapy,25,2026-02-10,PT
+263,65,F,Breast,Chemotherapy,10,2025-03-30,FR
+264,56,M,Hematology,Immunotherapy,11,2026-03-04,FR
+265,68,M,Prostate,Targeted therapy,15,2025-11-13,FR
+266,75,M,Lung,Targeted therapy,10,2025-08-15,ES
+267,64,F,Breast,Immunotherapy,20,2025-09-08,ES
+268,67,F,Breast,Immunotherapy,11,2025-10-02,FR
+269,63,F,Colorectal,Immunotherapy,20,2025-10-25,IT
+270,63,F,Breast,Immunotherapy,11,2025-06-30,FR
+271,54,F,Hematology,Immunotherapy,6,2025-05-01,FR
+272,66,F,Hematology,Targeted therapy,25,2025-04-02,FR
+273,61,M,Colorectal,Immunotherapy,14,2025-07-03,ES
+274,88,F,Colorectal,Oral therapy,18,2025-05-21,FR
+275,81,M,Lung,Immunotherapy,15,2025-10-06,FR
+276,67,F,Breast,Chemotherapy,9,2026-05-08,FR
+277,53,M,Prostate,Chemotherapy,25,2025-02-28,FR
+278,49,F,Breast,Immunotherapy,10,2025-06-16,ES
+279,77,F,Breast,Immunotherapy,25,2025-01-27,BE
+280,66,M,Lung,Immunotherapy,11,2026-06-11,FR
+281,68,M,Lung,Targeted therapy,1,2026-01-14,ES
+282,42,F,Lung,Chemotherapy,1,2025-05-11,FR
+283,74,F,Prostate,Targeted therapy,25,2025-08-12,FR
+284,68,M,Prostate,Targeted therapy,14,2026-01-26,FR
+285,49,M,Colorectal,Immunotherapy,10,2026-06-02,BE
+286,57,F,Prostate,Immunotherapy,21,2025-11-06,FR
+287,66,F,Lung,Chemotherapy,16,2025-05-27,ES
+288,63,F,Prostate,Immunotherapy,17,2026-01-12,FR
+289,59,M,Colorectal,Targeted therapy,18,2026-01-06,PT
+290,61,F,Breast,Oral therapy,5,2025-12-14,FR
+291,59,F,Hematology,Immunotherapy,3,2025-01-25,BE
+292,64,M,Lung,Chemotherapy,19,2026-01-17,ES
+293,80,F,Breast,Targeted therapy,1,2025-01-11,FR
+294,32,F,Breast,Targeted therapy,18,2026-05-04,ES
+295,60,F,Lung,Chemotherapy,4,2026-04-22,ES
+296,65,F,Lung,Targeted therapy,7,2025-11-01,FR
+297,66,F,Colorectal,Chemotherapy,18,2025-12-15,FR
+298,58,F,Hematology,Chemotherapy,16,2025-02-06,ES
+299,41,M,Lung,Chemotherapy,20,2026-04-18,ES
+300,66,M,Colorectal,Chemotherapy,16,2025-05-27,FR
+301,83,F,Lung,Oral therapy,2,2025-05-22,PT
+302,44,M,Prostate,Immunotherapy,21,2026-01-18,FR
+303,73,F,Breast,Chemotherapy,6,2026-05-22,FR
+304,59,M,Lung,Immunotherapy,4,2025-09-24,FR
+305,62,F,Colorectal,Chemotherapy,22,2025-10-02,FR
+306,50,M,Colorectal,Chemotherapy,5,2025-10-24,FR
+307,58,F,Prostate,Chemotherapy,14,2025-06-07,FR
+308,78,M,Colorectal,Targeted therapy,13,2025-11-19,FR
+309,69,F,Prostate,Chemotherapy,20,2026-06-03,FR
+310,83,M,Lung,Targeted therapy,2,2025-07-26,ES
+311,77,F,Breast,Chemotherapy,3,2026-02-22,FR
+312,68,M,Lung,Targeted therapy,11,2026-02-22,PT
+313,83,F,Breast,Targeted therapy,12,2026-04-05,FR
+314,68,M,Lung,Chemotherapy,20,2026-01-26,FR
+315,72,M,Lung,Chemotherapy,16,2026-05-13,FR
+316,59,M,Lung,Oral therapy,4,2026-01-21,ES
+317,63,F,Colorectal,Immunotherapy,25,2026-06-12,FR
+318,54,F,Lung,Immunotherapy,12,2026-01-22,FR
+319,74,F,Colorectal,Chemotherapy,25,2026-03-28,PT
+320,48,F,Colorectal,Chemotherapy,25,2026-04-26,ES
+321,72,M,Lung,Immunotherapy,2,2026-06-16,ES
+322,60,M,Lung,Oral therapy,13,2025-11-18,FR
+323,77,M,Colorectal,Chemotherapy,11,2026-01-19,FR
+324,72,F,Colorectal,Targeted therapy,13,2026-06-07,FR
+325,84,M,Lung,Targeted therapy,8,2025-07-25,ES
+326,71,M,Lung,Chemotherapy,14,2025-03-06,FR
+327,44,M,Colorectal,Chemotherapy,13,2026-04-23,FR
+328,62,F,Colorectal,Chemotherapy,5,2025-12-08,FR
+329,48,F,Breast,Immunotherapy,8,2025-08-20,FR
+330,56,M,Lung,Immunotherapy,4,2026-01-23,ES
+331,81,F,Hematology,Immunotherapy,22,2025-01-18,FR
+332,70,F,Breast,Chemotherapy,17,2025-09-15,FR
+333,54,M,Hematology,Targeted therapy,10,2025-05-24,FR
+334,50,M,Lung,Immunotherapy,10,2025-06-05,FR
+335,63,M,Colorectal,Immunotherapy,2,2026-06-08,FR
+336,48,M,Lung,Immunotherapy,8,2025-10-25,FR
+337,54,F,Breast,Chemotherapy,24,2025-03-17,ES
+338,66,F,Hematology,Targeted therapy,1,2025-07-16,ES
+339,76,F,Lung,Chemotherapy,4,2025-05-12,BE
+340,70,M,Hematology,Chemotherapy,22,2026-05-06,IT
+341,35,F,Breast,Chemotherapy,14,2025-06-07,FR
+342,66,M,Hematology,Immunotherapy,1,2025-07-12,FR
+343,63,F,Hematology,Immunotherapy,13,2025-06-30,FR
+344,67,M,Colorectal,Chemotherapy,19,2025-04-05,ES
+345,82,F,Breast,Oral therapy,9,2026-02-26,FR
+346,38,F,Colorectal,Targeted therapy,10,2025-11-08,FR
+347,55,F,Colorectal,Chemotherapy,16,2025-08-24,FR
+348,70,F,Hematology,Targeted therapy,15,2025-08-02,FR
+349,44,M,Lung,Chemotherapy,23,2025-12-27,ES
+350,80,F,Breast,Oral therapy,7,2025-02-21,ES
+351,67,F,Breast,Chemotherapy,7,2026-05-19,FR
+352,73,M,Colorectal,Chemotherapy,4,2025-11-02,IT
+353,56,M,Hematology,Immunotherapy,17,2025-05-03,FR
+354,72,F,Breast,Chemotherapy,14,2025-10-18,FR
+355,75,F,Prostate,Targeted therapy,9,2026-04-06,FR
+356,65,F,Hematology,Immunotherapy,18,2025-04-04,ES
+357,65,M,Lung,Chemotherapy,10,2025-10-10,FR
+358,66,F,Breast,Immunotherapy,5,2025-11-19,FR
+359,52,F,Colorectal,Oral therapy,14,2026-03-14,BE
+360,61,F,Colorectal,Targeted therapy,11,2025-11-03,FR
+361,61,M,Lung,Immunotherapy,11,2026-02-02,FR
+362,67,F,Prostate,Chemotherapy,12,2026-02-22,ES
+363,74,M,Colorectal,Chemotherapy,23,2026-04-27,IT
+364,50,F,Hematology,Oral therapy,6,2025-07-15,ES
+365,61,M,Hematology,Targeted therapy,7,2026-01-16,BE
+366,80,F,Prostate,Immunotherapy,15,2025-05-15,FR
+367,54,F,Colorectal,Oral therapy,2,2026-04-01,ES
+368,53,F,Breast,Chemotherapy,4,2026-05-29,PT
+369,65,M,Colorectal,Targeted therapy,15,2025-06-08,FR
+370,73,M,Lung,Chemotherapy,13,2025-10-31,FR
+371,63,F,Colorectal,Chemotherapy,17,2026-03-21,BE
+372,78,F,Breast,Immunotherapy,3,2025-01-15,FR
+373,73,M,Colorectal,Chemotherapy,22,2026-01-16,FR
+374,73,F,Breast,Oral therapy,13,2026-03-20,PT
+375,69,F,Breast,Chemotherapy,4,2026-04-16,IT
+376,90,F,Breast,Targeted therapy,8,2025-04-17,BE
+377,60,M,Colorectal,Targeted therapy,6,2026-02-13,IT
+378,38,M,Prostate,Targeted therapy,12,2026-03-01,FR
+379,82,M,Lung,Oral therapy,12,2025-01-02,IT
+380,57,M,Hematology,Immunotherapy,11,2026-01-16,FR
+381,64,F,Hematology,Chemotherapy,12,2025-12-05,ES
+382,78,F,Lung,Chemotherapy,23,2026-06-08,FR
+383,43,F,Colorectal,Chemotherapy,24,2025-01-24,PT
+384,47,F,Lung,Oral therapy,13,2026-06-06,FR
+385,43,F,Breast,Immunotherapy,25,2025-11-05,PT
+386,53,F,Colorectal,Chemotherapy,21,2025-05-29,FR
+387,68,F,Breast,Chemotherapy,21,2025-07-29,FR
+388,69,M,Hematology,Immunotherapy,6,2026-02-18,FR
+389,66,F,Hematology,Targeted therapy,11,2026-06-22,FR
+390,46,F,Prostate,Chemotherapy,9,2025-06-21,ES
+391,35,M,Colorectal,Targeted therapy,3,2026-06-16,FR
+392,63,M,Colorectal,Immunotherapy,2,2025-12-06,FR
+393,57,M,Hematology,Targeted therapy,16,2025-04-14,FR
+394,68,M,Lung,Chemotherapy,11,2025-11-19,FR
+395,71,M,Lung,Immunotherapy,21,2026-03-09,ES
+396,64,F,Colorectal,Chemotherapy,17,2025-01-30,FR
+397,72,F,Lung,Chemotherapy,3,2025-02-12,FR
+398,65,M,Lung,Targeted therapy,21,2025-01-03,FR
+399,69,F,Breast,Immunotherapy,13,2025-11-05,FR
+400,54,F,Colorectal,Chemotherapy,15,2025-02-01,ES
+401,60,F,Breast,Oral therapy,25,2026-05-19,FR
+402,65,F,Breast,Chemotherapy,17,2025-03-11,FR
+403,72,F,Breast,Immunotherapy,1,2025-02-08,ES
+404,58,F,Lung,Oral therapy,5,2025-05-20,FR
+405,69,M,Hematology,Immunotherapy,11,2026-02-17,FR
+406,59,M,Lung,Targeted therapy,1,2026-05-05,FR
+407,61,F,Colorectal,Immunotherapy,5,2025-05-16,IT
+408,72,M,Prostate,Targeted therapy,20,2025-10-08,FR
+409,39,F,Lung,Targeted therapy,4,2026-02-22,FR
+410,47,M,Prostate,Targeted therapy,5,2026-03-07,IT
+411,45,M,Colorectal,Chemotherapy,13,2025-03-24,ES
+412,34,F,Colorectal,Targeted therapy,3,2026-03-29,ES
+413,54,M,Lung,Chemotherapy,7,2026-04-14,IT
+414,71,M,Lung,Oral therapy,24,2026-02-01,FR
+415,59,M,Hematology,Chemotherapy,16,2025-10-12,PT
+416,65,M,Prostate,Chemotherapy,25,2025-07-31,ES
+417,76,M,Hematology,Oral therapy,9,2026-04-26,FR
+418,78,F,Hematology,Chemotherapy,16,2026-04-12,FR
+419,62,M,Lung,Chemotherapy,6,2025-10-07,FR
+420,79,M,Prostate,Targeted therapy,10,2026-02-05,IT
+421,64,M,Lung,Chemotherapy,5,2025-08-04,FR
+422,52,F,Prostate,Chemotherapy,21,2026-02-06,FR
+423,55,M,Lung,Immunotherapy,5,2025-02-18,ES
+424,45,F,Breast,Chemotherapy,6,2026-05-02,ES
+425,52,M,Prostate,Chemotherapy,12,2025-10-06,FR
+426,58,F,Prostate,Chemotherapy,11,2025-11-20,PT
+427,72,M,Colorectal,Chemotherapy,8,2025-04-13,FR
+428,83,M,Lung,Chemotherapy,9,2025-10-13,PT
+429,46,F,Lung,Chemotherapy,8,2025-01-02,FR
+430,67,F,Hematology,Immunotherapy,23,2026-04-26,FR
+431,50,F,Lung,Immunotherapy,15,2026-02-09,ES
+432,68,M,Lung,Chemotherapy,23,2025-09-03,FR
+433,61,M,Colorectal,Chemotherapy,25,2026-03-28,FR
+434,41,F,Lung,Oral therapy,17,2026-03-15,FR
+435,74,F,Colorectal,Immunotherapy,21,2025-03-06,ES
+436,55,F,Lung,Immunotherapy,3,2025-01-30,IT
+437,56,F,Prostate,Immunotherapy,24,2025-05-17,PT
+438,50,M,Hematology,Chemotherapy,13,2025-01-01,BE
+439,55,M,Hematology,Targeted therapy,18,2025-11-06,IT
+440,68,F,Colorectal,Oral therapy,7,2025-10-13,FR
+441,60,M,Lung,Oral therapy,3,2025-10-18,FR
+442,66,F,Prostate,Chemotherapy,23,2025-02-09,IT
+443,67,M,Prostate,Chemotherapy,12,2026-05-11,IT
+444,78,F,Colorectal,Chemotherapy,4,2026-06-12,BE
+445,58,M,Colorectal,Chemotherapy,17,2025-11-15,ES
+446,45,M,Prostate,Chemotherapy,2,2025-01-03,FR
+447,75,F,Colorectal,Immunotherapy,12,2025-08-02,IT
+448,59,M,Prostate,Chemotherapy,18,2026-01-23,IT
+449,76,M,Lung,Oral therapy,19,2026-02-09,ES
+450,67,F,Lung,Chemotherapy,12,2025-05-12,PT
+451,61,F,Colorectal,Chemotherapy,10,2026-03-21,FR
+452,67,M,Lung,Oral therapy,21,2026-06-07,IT
+453,86,F,Hematology,Targeted therapy,5,2025-10-02,FR
+454,87,F,Colorectal,Chemotherapy,2,2025-07-26,PT
+455,63,F,Breast,Immunotherapy,4,2025-10-12,FR
+456,64,M,Prostate,Chemotherapy,21,2025-01-15,FR
+457,75,F,Prostate,Chemotherapy,12,2025-10-10,FR
+458,52,F,Prostate,Immunotherapy,1,2025-01-15,FR
+459,66,M,Lung,Chemotherapy,5,2025-01-19,FR
+460,62,F,Hematology,Immunotherapy,1,2025-10-26,BE
+461,66,M,Lung,Chemotherapy,21,2025-10-03,FR
+462,52,F,Colorectal,Targeted therapy,12,2026-06-17,IT
+463,43,M,Lung,Targeted therapy,2,2025-10-02,FR
+464,38,M,Colorectal,Chemotherapy,6,2026-06-14,FR
+465,49,F,Prostate,Chemotherapy,16,2026-03-12,ES
+466,57,M,Colorectal,Immunotherapy,15,2025-07-02,ES
+467,59,F,Lung,Targeted therapy,21,2026-05-16,FR
+468,86,F,Prostate,Targeted therapy,1,2025-09-18,PT
+469,76,F,Colorectal,Targeted therapy,2,2025-11-18,PT
+470,51,M,Lung,Immunotherapy,1,2025-02-24,FR
+471,67,F,Hematology,Chemotherapy,10,2025-04-25,BE
+472,58,F,Prostate,Immunotherapy,19,2025-10-09,ES
+473,59,F,Hematology,Chemotherapy,17,2025-05-27,ES
+474,65,F,Hematology,Targeted therapy,6,2025-11-20,FR
+475,70,F,Hematology,Chemotherapy,17,2025-02-13,FR
+476,58,F,Prostate,Chemotherapy,17,2025-05-16,FR
+477,75,F,Colorectal,Immunotherapy,5,2025-12-26,ES
+478,49,F,Breast,Immunotherapy,19,2025-11-27,ES
+479,63,M,Colorectal,Immunotherapy,11,2026-06-16,FR
+480,92,F,Prostate,Immunotherapy,2,2026-05-01,ES
+481,65,M,Colorectal,Oral therapy,10,2026-03-14,FR
+482,80,F,Hematology,Targeted therapy,20,2025-01-01,FR
+483,64,F,Breast,Oral therapy,18,2025-11-22,IT
+484,69,F,Lung,Immunotherapy,7,2025-05-04,FR
+485,62,F,Colorectal,Immunotherapy,19,2025-05-25,FR
+486,60,F,Lung,Immunotherapy,10,2025-04-24,FR
+487,53,M,Lung,Immunotherapy,12,2025-09-04,FR
+488,68,F,Breast,Chemotherapy,3,2025-03-08,ES
+489,52,F,Prostate,Immunotherapy,25,2025-10-15,BE
+490,70,M,Lung,Chemotherapy,21,2025-03-31,FR
+491,76,F,Breast,Chemotherapy,5,2025-09-28,FR
+492,67,F,Breast,Oral therapy,15,2025-12-04,FR
+493,59,F,Lung,Chemotherapy,20,2025-04-08,FR
+494,68,F,Breast,Immunotherapy,13,2025-02-25,FR
+495,59,F,Prostate,Immunotherapy,6,2026-03-12,FR
+496,74,M,Prostate,Chemotherapy,25,2026-02-03,PT
+497,41,M,Lung,Oral therapy,7,2025-05-22,FR
+498,58,F,Colorectal,Chemotherapy,9,2026-04-24,FR
+499,39,M,Lung,Oral therapy,10,2025-04-30,FR
+500,45,M,Lung,Targeted therapy,23,2026-05-16,PT
+501,79,F,Hematology,Chemotherapy,13,2025-03-03,FR
+502,73,M,Colorectal,Chemotherapy,18,2025-12-23,FR
+503,54,M,Hematology,Chemotherapy,23,2025-01-11,PT
+504,44,M,Lung,Chemotherapy,24,2025-04-17,FR
+505,27,M,Lung,Chemotherapy,22,2025-08-07,IT
+506,56,F,Lung,Oral therapy,23,2025-02-16,FR
+507,92,F,Lung,Chemotherapy,24,2025-09-04,ES
+508,68,F,Hematology,Targeted therapy,25,2025-05-06,BE
+509,56,F,Breast,Chemotherapy,17,2025-02-23,FR
+510,68,F,Hematology,Oral therapy,4,2026-06-04,ES
+511,44,M,Hematology,Chemotherapy,3,2026-06-15,FR
+512,59,F,Colorectal,Immunotherapy,20,2026-06-04,ES
+513,64,F,Lung,Immunotherapy,8,2025-03-25,IT
+514,61,M,Colorectal,Chemotherapy,21,2025-07-26,ES
+515,72,F,Breast,Targeted therapy,24,2025-06-26,IT
+516,67,F,Prostate,Chemotherapy,17,2025-06-25,FR
+517,71,M,Lung,Immunotherapy,20,2025-08-13,FR
+518,54,F,Hematology,Immunotherapy,7,2025-10-03,FR
+519,73,F,Colorectal,Immunotherapy,11,2025-09-19,ES
+520,82,F,Colorectal,Chemotherapy,25,2025-06-07,IT
+521,51,M,Prostate,Chemotherapy,21,2026-06-14,ES
+522,52,F,Colorectal,Chemotherapy,6,2026-06-14,FR
+523,79,F,Hematology,Chemotherapy,24,2025-06-28,FR
+524,60,F,Breast,Chemotherapy,13,2025-04-30,ES
+525,79,F,Hematology,Oral therapy,22,2025-10-15,IT
+526,57,M,Prostate,Immunotherapy,14,2025-07-19,FR
+527,80,F,Hematology,Immunotherapy,16,2026-06-18,FR
+528,64,M,Lung,Chemotherapy,5,2025-08-20,FR
+529,66,F,Prostate,Chemotherapy,9,2025-01-22,FR
+530,81,F,Lung,Immunotherapy,19,2025-03-09,BE
+531,58,M,Prostate,Chemotherapy,22,2025-02-10,FR
+532,51,F,Breast,Chemotherapy,3,2025-07-26,FR
+533,57,F,Lung,Immunotherapy,2,2025-06-20,FR
+534,68,M,Lung,Immunotherapy,18,2026-04-08,FR
+535,44,F,Lung,Oral therapy,12,2026-04-26,BE
+536,70,F,Lung,Chemotherapy,22,2025-03-17,FR
+537,56,M,Prostate,Immunotherapy,2,2026-05-26,FR
+538,76,F,Breast,Chemotherapy,9,2025-11-12,FR
+539,34,F,Prostate,Chemotherapy,1,2025-06-15,BE
+540,53,F,Breast,Targeted therapy,18,2025-08-08,BE
+541,42,F,Prostate,Chemotherapy,22,2025-08-27,FR
+542,53,F,Prostate,Immunotherapy,4,2025-04-03,ES
+543,65,M,Lung,Immunotherapy,9,2026-04-14,FR
+544,60,F,Prostate,Chemotherapy,22,2025-01-07,FR
+545,59,M,Hematology,Oral therapy,2,2025-02-07,FR
+546,61,F,Prostate,Immunotherapy,24,2025-05-28,PT
+547,65,F,Lung,Targeted therapy,23,2025-03-19,IT
+548,50,F,Lung,Immunotherapy,4,2025-02-03,FR
+549,71,M,Prostate,Oral therapy,4,2025-07-27,FR
+550,70,F,Breast,Chemotherapy,18,2025-07-23,FR
+551,67,F,Prostate,Immunotherapy,1,2025-03-09,FR
+552,69,M,Lung,Targeted therapy,13,2026-03-14,FR
+553,66,M,Prostate,Chemotherapy,2,2026-04-22,FR
+554,87,F,Breast,Chemotherapy,14,2026-01-24,BE
+555,61,M,Lung,Oral therapy,9,2025-10-09,FR
+556,59,F,Hematology,Immunotherapy,18,2026-05-27,PT
+557,53,F,Hematology,Targeted therapy,23,2025-07-09,FR
+558,50,F,Hematology,Immunotherapy,13,2025-08-19,FR
+559,48,F,Hematology,Targeted therapy,17,2025-01-09,FR
+560,52,F,Lung,Oral therapy,16,2026-01-18,IT
+561,62,M,Lung,Immunotherapy,25,2025-02-19,FR
+562,67,F,Breast,Chemotherapy,6,2025-12-26,FR
+563,63,M,Colorectal,Chemotherapy,6,2026-02-27,ES
+564,53,M,Lung,Immunotherapy,10,2025-04-28,ES
+565,73,M,Hematology,Targeted therapy,19,2025-11-27,ES
+566,71,M,Lung,Immunotherapy,22,2025-06-13,FR
+567,61,M,Lung,Chemotherapy,7,2025-08-04,FR
+568,55,M,Lung,Chemotherapy,3,2025-10-14,PT
+569,69,F,Breast,Immunotherapy,16,2025-05-15,ES
+570,65,F,Breast,Targeted therapy,15,2026-03-07,ES
+571,45,F,Colorectal,Chemotherapy,10,2025-08-02,FR
+572,62,F,Lung,Immunotherapy,5,2025-09-07,FR
+573,66,F,Colorectal,Targeted therapy,22,2026-03-16,IT
+574,52,M,Hematology,Oral therapy,22,2025-05-03,ES
+575,65,F,Colorectal,Chemotherapy,19,2025-09-02,FR
+576,45,M,Colorectal,Oral therapy,15,2026-06-21,IT
+577,79,F,Lung,Immunotherapy,7,2025-08-04,FR
+578,77,F,Breast,Targeted therapy,11,2025-03-04,FR
+579,59,F,Lung,Chemotherapy,2,2025-06-03,FR
+580,67,F,Hematology,Immunotherapy,7,2026-06-01,ES
+581,34,F,Colorectal,Immunotherapy,12,2026-02-14,FR
+582,49,F,Breast,Chemotherapy,11,2026-03-13,FR
+583,59,F,Lung,Immunotherapy,3,2025-05-17,ES
+584,50,F,Prostate,Immunotherapy,24,2026-03-30,FR
+585,71,F,Colorectal,Immunotherapy,7,2025-08-01,IT
+586,86,F,Colorectal,Chemotherapy,13,2026-03-06,FR
+587,48,F,Hematology,Immunotherapy,12,2026-04-21,FR
+588,52,F,Colorectal,Chemotherapy,12,2025-04-23,ES
+589,65,F,Colorectal,Oral therapy,22,2026-05-22,ES
+590,82,F,Breast,Oral therapy,19,2025-12-08,FR
+591,48,F,Breast,Chemotherapy,22,2026-01-30,ES
+592,65,M,Hematology,Chemotherapy,10,2026-02-13,IT
+593,84,M,Colorectal,Chemotherapy,7,2025-04-01,PT
+594,43,M,Lung,Immunotherapy,11,2026-02-07,PT
+595,47,F,Colorectal,Oral therapy,15,2025-04-25,FR
+596,57,F,Breast,Immunotherapy,9,2025-05-27,FR
+597,56,F,Prostate,Chemotherapy,12,2025-03-04,FR
+598,72,M,Lung,Chemotherapy,4,2025-04-08,FR
+599,65,M,Prostate,Chemotherapy,15,2026-06-13,ES
+600,41,M,Colorectal,Targeted therapy,18,2025-06-27,FR
+601,69,M,Lung,Immunotherapy,14,2025-07-28,FR
+602,56,F,Breast,Immunotherapy,22,2025-09-17,FR
+603,78,M,Prostate,Chemotherapy,25,2026-01-20,FR
+604,55,M,Lung,Oral therapy,23,2025-11-06,FR
+605,55,F,Breast,Chemotherapy,3,2025-10-17,ES
+606,69,M,Prostate,Targeted therapy,23,2026-03-28,FR
+607,72,F,Lung,Oral therapy,9,2025-09-25,FR
+608,68,M,Lung,Immunotherapy,12,2026-02-20,FR
+609,42,M,Lung,Oral therapy,11,2026-05-07,PT
+610,69,F,Hematology,Chemotherapy,8,2026-01-01,FR
+611,50,M,Lung,Targeted therapy,22,2025-01-20,FR
+612,65,F,Breast,Chemotherapy,16,2025-05-23,FR
+613,45,M,Lung,Immunotherapy,25,2025-11-30,FR
+614,68,M,Lung,Chemotherapy,24,2025-09-16,IT
+615,53,M,Lung,Chemotherapy,11,2025-06-03,ES
+616,47,M,Lung,Chemotherapy,19,2025-07-01,BE
+617,71,F,Breast,Chemotherapy,13,2025-02-12,PT
+618,65,F,Lung,Immunotherapy,13,2025-05-07,FR
+619,55,F,Hematology,Immunotherapy,19,2026-02-27,FR
+620,80,F,Breast,Chemotherapy,18,2025-01-06,FR
+621,57,F,Breast,Oral therapy,23,2026-03-28,FR
+622,63,F,Hematology,Oral therapy,20,2025-07-03,FR
+623,66,F,Hematology,Chemotherapy,16,2026-03-13,FR
+624,55,F,Colorectal,Immunotherapy,23,2025-05-19,FR
+625,68,M,Lung,Immunotherapy,3,2026-03-24,FR
+626,56,F,Lung,Targeted therapy,20,2025-11-05,ES
+627,58,M,Lung,Chemotherapy,10,2026-04-05,ES
+628,79,F,Breast,Targeted therapy,11,2025-02-03,BE
+629,50,F,Lung,Chemotherapy,20,2026-03-07,FR
+630,34,F,Colorectal,Chemotherapy,7,2025-05-27,FR
+631,82,F,Lung,Targeted therapy,23,2025-07-13,BE
+632,92,F,Colorectal,Immunotherapy,13,2025-01-25,ES
+633,58,F,Breast,Targeted therapy,9,2026-05-31,FR
+634,39,F,Lung,Chemotherapy,9,2025-12-13,FR
+635,59,F,Prostate,Chemotherapy,11,2026-06-14,FR
+636,59,M,Hematology,Chemotherapy,24,2025-11-03,IT
+637,60,F,Lung,Chemotherapy,3,2025-03-27,ES
+638,49,M,Colorectal,Chemotherapy,13,2025-07-02,FR
+639,69,F,Breast,Immunotherapy,21,2025-08-26,FR
+640,69,M,Lung,Immunotherapy,12,2025-03-21,FR
+641,45,M,Prostate,Targeted therapy,15,2026-05-19,FR
+642,71,M,Lung,Chemotherapy,9,2026-06-02,ES
+643,87,M,Lung,Chemotherapy,4,2025-11-01,FR
+644,65,F,Lung,Targeted therapy,16,2025-11-12,FR
+645,58,F,Breast,Chemotherapy,23,2026-01-15,FR
+646,61,F,Breast,Oral therapy,14,2026-01-02,IT
+647,70,M,Lung,Chemotherapy,11,2025-02-03,FR
+648,42,M,Hematology,Immunotherapy,4,2025-10-14,FR
+649,64,F,Colorectal,Oral therapy,24,2026-02-24,ES
+650,58,M,Lung,Immunotherapy,22,2026-03-12,PT
+651,85,F,Breast,Immunotherapy,23,2025-11-18,ES
+652,60,M,Colorectal,Targeted therapy,9,2026-04-30,PT
+653,83,M,Lung,Chemotherapy,16,2025-11-13,FR
+654,49,F,Colorectal,Targeted therapy,11,2025-07-26,IT
+655,70,M,Prostate,Oral therapy,6,2025-08-28,IT
+656,66,M,Lung,Oral therapy,6,2026-01-08,FR
+657,52,F,Breast,Immunotherapy,10,2026-04-24,ES
+658,65,F,Breast,Chemotherapy,14,2025-05-05,FR
+659,77,F,Breast,Targeted therapy,4,2025-06-08,FR
+660,59,M,Lung,Immunotherapy,18,2025-12-19,FR
+661,42,F,Hematology,Chemotherapy,12,2026-02-17,FR
+662,62,M,Lung,Chemotherapy,23,2025-08-04,BE
+663,52,M,Colorectal,Chemotherapy,7,2025-12-14,FR
+664,58,F,Colorectal,Immunotherapy,2,2025-01-04,FR
+665,62,F,Breast,Chemotherapy,8,2025-06-07,FR
+666,42,M,Lung,Chemotherapy,25,2026-05-31,FR
+667,43,M,Lung,Chemotherapy,9,2025-11-08,FR
+668,68,F,Colorectal,Oral therapy,18,2026-04-14,FR
+669,56,F,Lung,Chemotherapy,22,2025-04-28,ES
+670,32,F,Prostate,Chemotherapy,8,2025-06-07,BE
+671,72,M,Hematology,Immunotherapy,17,2026-06-11,FR
+672,66,F,Prostate,Chemotherapy,6,2026-06-23,BE
+673,54,M,Hematology,Oral therapy,10,2026-04-19,ES
+674,47,F,Prostate,Oral therapy,8,2025-06-21,ES
+675,73,M,Hematology,Immunotherapy,17,2026-03-09,FR
+676,67,F,Prostate,Immunotherapy,22,2025-09-05,FR
+677,91,F,Prostate,Chemotherapy,7,2026-04-01,PT
+678,68,M,Prostate,Chemotherapy,8,2026-04-05,FR
+679,67,M,Hematology,Chemotherapy,21,2025-08-23,FR
+680,60,F,Lung,Chemotherapy,12,2025-06-14,PT
+681,72,F,Colorectal,Chemotherapy,13,2026-06-11,FR
+682,70,F,Colorectal,Immunotherapy,18,2025-09-01,ES
+683,78,F,Hematology,Chemotherapy,4,2025-08-22,FR
+684,56,F,Lung,Chemotherapy,22,2025-12-26,IT
+685,57,M,Prostate,Immunotherapy,10,2026-05-21,FR
+686,57,F,Prostate,Immunotherapy,17,2025-03-12,FR
+687,72,M,Hematology,Chemotherapy,11,2026-06-16,ES
+688,80,F,Breast,Chemotherapy,19,2025-08-17,FR
+689,57,F,Prostate,Chemotherapy,16,2025-01-14,IT
+690,57,M,Prostate,Chemotherapy,5,2025-06-17,ES
+691,66,F,Hematology,Targeted therapy,5,2025-09-07,FR
+692,60,M,Hematology,Oral therapy,22,2026-01-01,FR
+693,74,F,Colorectal,Immunotherapy,13,2025-11-02,IT
+694,35,M,Colorectal,Immunotherapy,7,2025-03-15,ES
+695,53,M,Lung,Targeted therapy,4,2025-09-21,IT
+696,53,M,Hematology,Immunotherapy,4,2025-05-06,FR
+697,35,F,Breast,Chemotherapy,23,2025-05-26,IT
+698,51,F,Prostate,Chemotherapy,25,2026-01-20,FR
+699,52,F,Prostate,Immunotherapy,10,2026-03-10,ES
+700,60,F,Lung,Immunotherapy,6,2025-03-26,FR
+701,76,F,Breast,Chemotherapy,11,2025-11-22,FR
+702,60,F,Breast,Chemotherapy,4,2025-08-16,BE
+703,50,F,Hematology,Chemotherapy,14,2025-07-01,BE
+704,62,F,Colorectal,Chemotherapy,16,2026-01-20,FR
+705,75,F,Breast,Immunotherapy,25,2025-05-15,IT
+706,51,F,Prostate,Targeted therapy,8,2026-02-18,FR
+707,52,F,Breast,Immunotherapy,5,2025-08-05,FR
+708,69,M,Hematology,Chemotherapy,4,2025-02-21,FR
+709,60,F,Lung,Chemotherapy,10,2026-03-04,FR
+710,70,F,Breast,Targeted therapy,16,2026-04-06,FR
+711,62,F,Breast,Immunotherapy,2,2025-11-01,FR
+712,71,M,Colorectal,Chemotherapy,19,2026-01-26,FR
+713,50,F,Lung,Chemotherapy,12,2025-03-21,ES
+714,62,M,Prostate,Targeted therapy,20,2025-07-03,PT
+715,60,M,Lung,Targeted therapy,12,2025-07-08,ES
+716,48,F,Lung,Oral therapy,4,2026-02-17,FR
+717,44,M,Lung,Immunotherapy,1,2025-07-10,ES
+718,71,M,Lung,Immunotherapy,14,2026-01-29,FR
+719,58,F,Hematology,Immunotherapy,14,2025-06-15,ES
+720,50,F,Breast,Chemotherapy,21,2025-11-21,FR
+721,61,M,Hematology,Targeted therapy,22,2025-04-24,FR
+722,76,M,Lung,Immunotherapy,5,2025-10-29,FR
+723,35,F,Breast,Chemotherapy,8,2025-02-13,PT
+724,45,F,Breast,Oral therapy,6,2026-02-01,IT
+725,51,M,Lung,Chemotherapy,3,2025-01-16,ES
+726,80,F,Prostate,Chemotherapy,1,2026-06-24,BE
+727,66,M,Colorectal,Chemotherapy,3,2026-03-30,IT
+728,72,F,Lung,Oral therapy,14,2025-11-09,FR
+729,49,M,Colorectal,Oral therapy,4,2026-05-07,ES
+730,49,M,Colorectal,Immunotherapy,5,2026-03-13,FR
+731,68,M,Hematology,Oral therapy,3,2025-03-19,FR
+732,63,M,Hematology,Oral therapy,19,2026-02-06,FR
+733,69,M,Colorectal,Targeted therapy,16,2025-07-23,BE
+734,60,M,Prostate,Oral therapy,25,2026-04-08,ES
+735,66,M,Prostate,Chemotherapy,3,2026-04-12,FR
+736,64,F,Lung,Targeted therapy,6,2026-05-31,FR
+737,72,M,Prostate,Immunotherapy,12,2025-09-01,FR
+738,72,F,Breast,Targeted therapy,17,2025-04-15,ES
+739,43,M,Prostate,Chemotherapy,4,2025-03-09,IT
+740,36,M,Hematology,Targeted therapy,6,2025-03-31,FR
+741,75,F,Breast,Oral therapy,11,2026-06-20,FR
+742,77,F,Prostate,Chemotherapy,1,2025-11-13,FR
+743,50,F,Hematology,Oral therapy,10,2025-07-09,FR
+744,40,M,Lung,Chemotherapy,19,2025-08-31,FR
+745,64,F,Colorectal,Chemotherapy,14,2025-04-04,FR
+746,74,F,Hematology,Chemotherapy,11,2025-11-05,FR
+747,84,M,Hematology,Targeted therapy,13,2025-08-18,FR
+748,69,M,Lung,Immunotherapy,24,2026-03-07,IT
+749,58,F,Lung,Chemotherapy,14,2025-01-12,FR
+750,52,F,Colorectal,Immunotherapy,14,2026-05-19,FR
+751,63,M,Lung,Chemotherapy,24,2025-02-02,ES
+752,59,M,Lung,Immunotherapy,4,2025-08-14,IT
+753,50,M,Lung,Oral therapy,3,2025-07-03,FR
+754,87,F,Breast,Targeted therapy,12,2026-01-23,FR
+755,84,F,Colorectal,Targeted therapy,8,2025-12-22,ES
+756,76,F,Colorectal,Immunotherapy,6,2025-04-17,FR
+757,51,M,Colorectal,Oral therapy,3,2025-09-22,ES
+758,73,F,Prostate,Chemotherapy,22,2025-10-16,FR
+759,70,F,Lung,Chemotherapy,16,2025-09-08,FR
+760,68,M,Lung,Chemotherapy,18,2025-01-12,FR
+761,77,M,Lung,Immunotherapy,3,2025-04-07,ES
+762,70,M,Lung,Immunotherapy,9,2025-09-30,FR
+763,71,F,Lung,Targeted therapy,16,2025-05-21,FR
+764,70,F,Breast,Chemotherapy,14,2025-10-22,FR
+765,67,F,Breast,Chemotherapy,18,2025-03-30,ES
+766,41,F,Breast,Immunotherapy,17,2026-02-02,FR
+767,64,F,Colorectal,Oral therapy,11,2025-04-12,ES
+768,56,F,Colorectal,Chemotherapy,20,2025-12-17,ES
+769,47,M,Hematology,Chemotherapy,7,2026-03-28,FR
+770,83,M,Prostate,Chemotherapy,3,2025-07-13,BE
+771,83,M,Colorectal,Immunotherapy,23,2025-03-17,IT
+772,79,F,Breast,Chemotherapy,1,2025-01-04,FR
+773,66,F,Colorectal,Chemotherapy,8,2025-07-14,FR
+774,79,F,Breast,Immunotherapy,3,2025-03-04,FR
+775,63,F,Lung,Chemotherapy,6,2026-04-22,FR
+776,65,F,Lung,Chemotherapy,10,2026-06-10,FR
+777,49,F,Lung,Chemotherapy,4,2026-06-14,IT
+778,67,M,Lung,Oral therapy,12,2026-05-14,PT
+779,63,F,Colorectal,Immunotherapy,24,2025-11-13,FR
+780,47,M,Prostate,Chemotherapy,4,2025-06-25,FR
+781,62,F,Prostate,Chemotherapy,24,2025-08-30,FR
+782,62,F,Colorectal,Immunotherapy,11,2025-05-20,FR
+783,84,F,Colorectal,Oral therapy,15,2026-03-30,FR
+784,73,F,Breast,Chemotherapy,12,2025-08-24,IT
+785,63,F,Prostate,Chemotherapy,8,2025-07-27,PT
+786,65,M,Colorectal,Chemotherapy,3,2026-01-08,FR
+787,63,F,Breast,Immunotherapy,15,2025-07-21,ES
+788,60,F,Lung,Oral therapy,23,2025-07-12,FR
+789,50,M,Hematology,Immunotherapy,14,2025-05-03,PT
+790,61,F,Colorectal,Chemotherapy,15,2025-02-06,FR
+791,54,M,Lung,Targeted therapy,17,2025-01-21,FR
+792,47,F,Colorectal,Targeted therapy,10,2025-08-06,ES
+793,69,M,Lung,Chemotherapy,4,2026-06-22,FR
+794,67,F,Lung,Chemotherapy,13,2025-05-21,FR
+795,41,F,Breast,Chemotherapy,22,2025-12-13,FR
+796,61,M,Lung,Targeted therapy,8,2025-06-25,ES
+797,74,M,Colorectal,Targeted therapy,22,2025-06-13,PT
+798,75,F,Breast,Targeted therapy,22,2025-03-29,FR
+799,75,M,Prostate,Targeted therapy,7,2025-11-01,FR
+800,63,F,Breast,Chemotherapy,15,2025-12-22,ES
+801,52,F,Colorectal,Chemotherapy,19,2025-07-09,FR
+802,49,F,Colorectal,Chemotherapy,13,2025-10-12,FR
+803,67,M,Colorectal,Oral therapy,18,2025-09-15,ES
+804,67,F,Colorectal,Immunotherapy,23,2025-05-27,FR
+805,78,M,Hematology,Chemotherapy,16,2026-01-09,PT
+806,76,F,Colorectal,Chemotherapy,21,2025-10-27,FR
+807,61,M,Prostate,Targeted therapy,21,2025-02-05,ES
+808,48,M,Prostate,Targeted therapy,21,2025-09-24,FR
+809,59,F,Breast,Targeted therapy,22,2025-07-30,FR
+810,65,F,Breast,Chemotherapy,6,2026-03-06,FR
+811,60,F,Lung,Oral therapy,1,2025-06-15,IT
+812,56,M,Lung,Targeted therapy,4,2026-06-01,IT
+813,66,F,Lung,Targeted therapy,7,2025-11-29,PT
+814,56,F,Lung,Targeted therapy,18,2025-03-12,FR
+815,55,F,Colorectal,Oral therapy,13,2025-08-06,FR
+816,66,M,Lung,Oral therapy,12,2026-04-23,ES
+817,58,F,Prostate,Immunotherapy,1,2025-05-18,ES
+818,65,F,Lung,Immunotherapy,18,2026-01-16,FR
+819,66,M,Prostate,Chemotherapy,10,2026-02-28,IT
+820,49,F,Breast,Targeted therapy,20,2026-01-09,FR
+821,57,M,Lung,Immunotherapy,3,2025-02-18,FR
+822,80,F,Breast,Chemotherapy,8,2025-07-22,IT
+823,49,F,Colorectal,Chemotherapy,2,2025-07-08,FR
+824,37,M,Lung,Oral therapy,8,2025-07-05,FR
+825,40,M,Hematology,Oral therapy,24,2026-04-20,FR
+826,63,M,Lung,Oral therapy,13,2025-01-04,BE
+827,63,F,Colorectal,Immunotherapy,11,2025-10-19,FR
+828,61,F,Breast,Targeted therapy,7,2026-06-15,ES
+829,77,F,Colorectal,Targeted therapy,7,2026-04-18,FR
+830,30,F,Lung,Chemotherapy,17,2025-11-24,FR
+831,67,F,Lung,Chemotherapy,25,2026-06-23,FR
+832,81,F,Breast,Oral therapy,19,2025-08-06,FR
+833,49,F,Breast,Chemotherapy,19,2025-11-27,FR
+834,58,F,Breast,Immunotherapy,12,2025-10-21,FR
+835,53,F,Hematology,Targeted therapy,3,2025-01-26,ES
+836,52,F,Lung,Targeted therapy,19,2025-01-22,FR
+837,59,M,Lung,Chemotherapy,21,2026-04-30,ES
+838,80,M,Hematology,Targeted therapy,13,2025-04-04,PT
+839,85,F,Breast,Chemotherapy,3,2025-07-11,FR
+840,58,M,Lung,Targeted therapy,18,2025-12-03,FR
+841,85,M,Prostate,Chemotherapy,24,2025-11-07,FR
+842,63,F,Hematology,Targeted therapy,6,2025-10-05,FR
+843,84,F,Prostate,Targeted therapy,4,2026-06-13,FR
+844,61,F,Lung,Chemotherapy,19,2026-03-02,FR
+845,64,F,Hematology,Chemotherapy,9,2026-05-24,FR
+846,67,M,Lung,Targeted therapy,18,2025-12-22,FR
+847,92,M,Hematology,Chemotherapy,18,2026-06-13,BE
+848,73,F,Prostate,Chemotherapy,7,2025-11-21,FR
+849,54,M,Hematology,Immunotherapy,2,2025-10-20,FR
+850,74,F,Breast,Oral therapy,14,2026-03-17,FR
+851,58,M,Lung,Immunotherapy,11,2026-04-15,ES
+852,57,M,Colorectal,Chemotherapy,22,2025-02-06,FR
+853,73,F,Colorectal,Oral therapy,9,2026-05-07,FR
+854,63,F,Colorectal,Immunotherapy,7,2026-01-09,ES
+855,66,M,Hematology,Immunotherapy,22,2026-04-30,FR
+856,63,M,Colorectal,Immunotherapy,19,2026-01-22,FR
+857,67,F,Lung,Chemotherapy,16,2026-05-16,FR
+858,68,F,Lung,Chemotherapy,24,2025-05-29,ES
+859,39,F,Breast,Targeted therapy,20,2025-04-12,BE
+860,70,M,Lung,Chemotherapy,22,2025-04-16,ES
+861,51,M,Lung,Targeted therapy,20,2025-05-17,FR
+862,45,M,Prostate,Chemotherapy,11,2025-04-26,FR
+863,62,M,Prostate,Chemotherapy,2,2025-08-27,FR
+864,64,M,Colorectal,Chemotherapy,16,2025-04-17,PT
+865,54,M,Lung,Immunotherapy,20,2025-03-27,IT
+866,72,F,Colorectal,Targeted therapy,25,2025-10-10,PT
+867,46,M,Prostate,Chemotherapy,18,2026-03-05,FR
+868,58,F,Hematology,Chemotherapy,15,2025-03-15,ES
+869,55,F,Colorectal,Chemotherapy,15,2025-10-04,IT
+870,62,M,Prostate,Targeted therapy,3,2025-12-23,ES
+871,66,M,Colorectal,Chemotherapy,1,2026-01-17,ES
+872,50,M,Lung,Targeted therapy,2,2025-02-26,FR
+873,71,F,Hematology,Chemotherapy,23,2026-02-01,ES
+874,63,F,Lung,Chemotherapy,20,2025-01-15,FR
+875,40,F,Lung,Targeted therapy,7,2025-05-08,FR
+876,39,F,Lung,Immunotherapy,11,2025-06-22,PT
+877,62,F,Colorectal,Chemotherapy,13,2026-04-06,IT
+878,60,F,Colorectal,Oral therapy,7,2025-04-14,PT
+879,61,F,Colorectal,Chemotherapy,11,2026-02-27,FR
+880,62,M,Lung,Chemotherapy,9,2026-06-18,FR
+881,65,F,Breast,Chemotherapy,18,2026-06-03,FR
+882,74,F,Hematology,Immunotherapy,19,2025-06-13,PT
+883,49,M,Lung,Targeted therapy,3,2025-02-21,ES
+884,48,F,Hematology,Chemotherapy,12,2025-04-30,BE
+885,49,M,Lung,Oral therapy,25,2026-02-20,FR
+886,66,M,Colorectal,Immunotherapy,22,2025-04-17,FR
+887,77,F,Colorectal,Oral therapy,20,2025-12-15,ES
+888,57,M,Prostate,Targeted therapy,19,2025-07-21,FR
+889,32,M,Lung,Oral therapy,1,2026-02-19,BE
+890,42,M,Hematology,Immunotherapy,25,2025-11-24,FR
+891,53,M,Colorectal,Chemotherapy,19,2025-11-13,FR
+892,56,M,Colorectal,Immunotherapy,23,2026-02-27,FR
+893,58,M,Colorectal,Targeted therapy,23,2026-05-31,IT
+894,63,F,Breast,Immunotherapy,7,2025-07-16,ES
+895,59,M,Lung,Targeted therapy,1,2025-10-13,ES
+896,75,M,Lung,Chemotherapy,17,2025-12-05,ES
+897,54,M,Lung,Targeted therapy,12,2026-03-21,FR
+898,52,M,Colorectal,Chemotherapy,1,2025-09-18,ES
+899,68,F,Lung,Oral therapy,7,2025-07-22,IT
+900,44,M,Lung,Chemotherapy,25,2026-04-03,FR
+901,67,M,Lung,Chemotherapy,10,2026-05-30,ES
+902,64,F,Breast,Targeted therapy,7,2025-11-04,FR
+903,61,F,Breast,Targeted therapy,17,2025-02-25,FR
+904,82,F,Colorectal,Targeted therapy,17,2025-06-06,FR
+905,55,F,Breast,Oral therapy,9,2025-09-07,PT
+906,87,M,Hematology,Chemotherapy,22,2026-01-15,FR
+907,60,F,Breast,Targeted therapy,15,2025-12-28,FR
+908,47,F,Breast,Chemotherapy,5,2026-03-19,ES
+909,63,M,Hematology,Immunotherapy,9,2025-01-17,FR
+910,50,M,Lung,Immunotherapy,22,2025-09-09,ES
+911,53,M,Lung,Chemotherapy,3,2026-01-14,IT
+912,67,M,Hematology,Immunotherapy,1,2026-06-18,FR
+913,69,M,Hematology,Targeted therapy,17,2025-03-18,FR
+914,55,M,Prostate,Chemotherapy,12,2026-04-20,BE
+915,74,M,Lung,Oral therapy,7,2025-01-05,FR
+916,76,F,Colorectal,Immunotherapy,12,2025-04-17,FR
+917,80,M,Hematology,Chemotherapy,5,2026-04-03,BE
+918,69,F,Hematology,Immunotherapy,10,2026-03-01,IT
+919,79,F,Breast,Chemotherapy,6,2026-06-10,ES
+920,40,F,Lung,Chemotherapy,15,2025-11-21,FR
+921,59,M,Lung,Targeted therapy,17,2025-11-29,IT
+922,52,M,Lung,Chemotherapy,23,2025-10-16,ES
+923,64,F,Colorectal,Chemotherapy,2,2025-10-04,ES
+924,56,M,Lung,Targeted therapy,9,2025-10-05,PT
+925,61,F,Lung,Chemotherapy,7,2025-06-07,ES
+926,85,M,Lung,Targeted therapy,15,2026-04-06,FR
+927,60,M,Lung,Targeted therapy,14,2025-07-12,FR
+928,67,M,Lung,Chemotherapy,22,2025-11-26,FR
+929,60,M,Lung,Immunotherapy,23,2025-12-28,FR
+930,63,F,Breast,Chemotherapy,20,2025-10-18,FR
+931,63,F,Hematology,Immunotherapy,5,2025-11-27,FR
+932,68,M,Lung,Chemotherapy,2,2025-01-27,PT
+933,76,M,Colorectal,Oral therapy,23,2025-06-20,FR
+934,82,F,Breast,Chemotherapy,24,2025-08-31,FR
+935,66,F,Breast,Targeted therapy,7,2025-08-01,FR
+936,70,F,Breast,Chemotherapy,2,2026-05-06,FR
+937,49,F,Breast,Chemotherapy,18,2026-04-30,ES
+938,61,F,Breast,Immunotherapy,15,2026-01-20,FR
+939,74,F,Lung,Immunotherapy,23,2025-07-10,FR
+940,73,M,Colorectal,Oral therapy,15,2025-01-28,PT
+941,65,F,Breast,Chemotherapy,20,2026-02-12,FR
+942,73,F,Lung,Chemotherapy,20,2026-04-23,FR
+943,68,F,Colorectal,Chemotherapy,1,2025-09-22,PT
+944,77,F,Breast,Chemotherapy,4,2026-03-23,FR
+945,66,M,Lung,Oral therapy,20,2026-05-18,ES
+946,58,F,Breast,Oral therapy,5,2025-10-23,PT
+947,67,M,Lung,Oral therapy,6,2025-04-24,IT
+948,27,M,Lung,Chemotherapy,19,2025-01-13,FR
+949,67,F,Hematology,Immunotherapy,6,2026-02-13,ES
+950,25,M,Hematology,Targeted therapy,4,2025-10-31,ES
+951,42,M,Hematology,Chemotherapy,1,2025-03-25,FR
+952,68,F,Lung,Targeted therapy,12,2025-01-30,IT
+953,68,F,Breast,Chemotherapy,16,2026-06-08,FR
+954,49,M,Lung,Chemotherapy,19,2025-06-23,IT
+955,54,M,Lung,Oral therapy,23,2025-06-26,ES
+956,79,F,Breast,Chemotherapy,17,2025-12-06,FR
+957,57,M,Lung,Oral therapy,19,2025-07-16,FR
+958,89,F,Lung,Chemotherapy,6,2026-05-08,IT
+959,62,M,Lung,Chemotherapy,9,2026-01-03,FR
+960,67,F,Breast,Chemotherapy,8,2025-07-13,FR
+961,82,F,Prostate,Chemotherapy,2,2025-05-24,FR
+962,64,M,Lung,Immunotherapy,25,2026-04-10,ES
+963,50,M,Hematology,Chemotherapy,7,2025-11-16,FR
+964,61,M,Lung,Immunotherapy,12,2026-05-11,FR
+965,62,F,Colorectal,Oral therapy,9,2025-07-06,ES
+966,46,F,Breast,Chemotherapy,2,2025-01-12,FR
+967,59,M,Lung,Chemotherapy,23,2026-05-01,FR
+968,54,M,Lung,Immunotherapy,6,2025-05-10,FR
+969,74,F,Breast,Targeted therapy,3,2026-04-02,IT
+970,63,M,Colorectal,Immunotherapy,9,2026-01-19,PT
+971,59,F,Breast,Chemotherapy,4,2025-05-06,FR
+972,61,F,Breast,Immunotherapy,25,2026-02-13,FR
+973,65,F,Hematology,Immunotherapy,5,2025-02-14,FR
+974,70,F,Breast,Chemotherapy,8,2025-07-31,BE
+975,51,F,Colorectal,Chemotherapy,7,2025-07-12,FR
+976,50,M,Colorectal,Oral therapy,1,2025-12-21,FR
+977,76,F,Breast,Chemotherapy,1,2025-10-16,IT
+978,58,F,Lung,Chemotherapy,13,2025-11-27,FR
+979,45,F,Breast,Chemotherapy,6,2025-09-15,FR
+980,68,F,Prostate,Immunotherapy,3,2026-02-04,FR
+981,68,F,Breast,Immunotherapy,8,2025-03-28,ES
+982,44,M,Lung,Chemotherapy,7,2026-01-24,FR
+983,65,F,Lung,Immunotherapy,11,2025-01-28,BE
+984,71,M,Hematology,Targeted therapy,25,2025-02-16,FR
+985,67,M,Prostate,Chemotherapy,8,2026-01-26,FR
+986,70,F,Hematology,Oral therapy,18,2025-03-27,PT
+987,46,M,Colorectal,Chemotherapy,20,2026-02-20,PT
+988,66,M,Colorectal,Chemotherapy,2,2025-03-13,ES
+989,59,M,Lung,Oral therapy,13,2025-03-21,ES
+990,57,M,Hematology,Targeted therapy,12,2026-05-19,FR
+991,73,M,Colorectal,Chemotherapy,13,2025-04-06,ES
+992,80,M,Lung,Targeted therapy,5,2026-05-09,FR
+993,84,M,Colorectal,Immunotherapy,12,2025-07-07,FR
+994,78,F,Colorectal,Chemotherapy,4,2026-03-07,IT
+995,61,M,Lung,Targeted therapy,24,2026-05-23,ES
+996,67,M,Lung,Targeted therapy,15,2025-03-05,FR
+997,72,M,Lung,Chemotherapy,1,2025-06-28,FR
+998,64,F,Prostate,Immunotherapy,13,2025-11-07,IT
+999,64,F,Lung,Chemotherapy,24,2026-04-13,FR
+1000,72,F,Prostate,Chemotherapy,19,2025-04-12,FR
+1001,62,F,Lung,Oral therapy,7,2025-04-11,FR
+1002,54,F,Prostate,Immunotherapy,23,2025-07-18,FR
+1003,58,F,Breast,Immunotherapy,5,2025-04-21,FR
+1004,70,F,Hematology,Immunotherapy,7,2025-05-25,BE
+1005,63,F,Lung,Immunotherapy,4,2025-03-12,FR
+1006,67,F,Breast,Chemotherapy,24,2026-03-24,FR
+1007,71,M,Lung,Oral therapy,18,2026-03-07,ES
+1008,58,F,Breast,Immunotherapy,13,2025-03-20,FR
+1009,72,F,Lung,Targeted therapy,17,2025-10-17,ES
+1010,67,F,Prostate,Immunotherapy,7,2025-12-15,ES
+1011,48,F,Hematology,Chemotherapy,2,2025-12-05,ES
+1012,80,F,Colorectal,Chemotherapy,22,2026-06-16,ES
+1013,56,M,Colorectal,Chemotherapy,25,2025-12-13,ES
+1014,43,M,Lung,Chemotherapy,1,2026-01-07,ES
+1015,50,F,Prostate,Targeted therapy,2,2025-01-18,ES
+1016,50,M,Prostate,Oral therapy,14,2025-02-12,FR
+1017,63,F,Breast,Chemotherapy,2,2025-12-01,ES
+1018,59,F,Hematology,Chemotherapy,19,2026-05-06,ES
+1019,58,F,Lung,Targeted therapy,24,2025-08-04,FR
+1020,70,F,Prostate,Chemotherapy,7,2025-12-14,PT
+1021,67,M,Hematology,Oral therapy,8,2025-04-24,FR
+1022,66,M,Prostate,Chemotherapy,22,2025-09-04,FR
+1023,67,M,Lung,Chemotherapy,9,2026-02-10,PT
+1024,70,F,Colorectal,Chemotherapy,7,2025-12-23,FR
+1025,37,M,Lung,Oral therapy,3,2025-03-03,FR
+1026,58,F,Prostate,Chemotherapy,21,2026-04-20,FR
+1027,36,F,Breast,Targeted therapy,24,2026-05-16,IT
+1028,63,F,Colorectal,Chemotherapy,2,2025-09-15,FR
+1029,62,M,Hematology,Chemotherapy,21,2025-07-04,ES
+1030,75,M,Lung,Oral therapy,4,2025-10-14,ES
+1031,77,F,Lung,Chemotherapy,4,2026-03-09,ES
+1032,65,M,Colorectal,Chemotherapy,10,2025-09-02,IT
+1033,56,M,Lung,Immunotherapy,11,2025-01-17,PT
+1034,68,M,Lung,Oral therapy,22,2025-02-09,FR
+1035,56,F,Breast,Chemotherapy,18,2026-03-15,BE
+1036,62,M,Lung,Chemotherapy,4,2026-03-02,FR
+1037,74,M,Colorectal,Oral therapy,15,2026-02-21,FR
+1038,56,M,Colorectal,Targeted therapy,22,2025-03-10,FR
+1039,72,F,Breast,Oral therapy,17,2025-04-03,ES
+1040,71,M,Lung,Targeted therapy,6,2025-08-02,FR
+1041,51,F,Lung,Targeted therapy,4,2025-05-05,FR
+1042,74,M,Lung,Chemotherapy,12,2025-07-28,FR
+1043,71,F,Prostate,Chemotherapy,12,2025-10-29,FR
+1044,64,F,Lung,Targeted therapy,9,2025-06-01,FR
+1045,53,F,Colorectal,Targeted therapy,3,2025-03-08,PT
+1046,52,F,Hematology,Oral therapy,3,2025-08-06,FR
+1047,56,F,Colorectal,Immunotherapy,14,2026-01-26,FR
+1048,69,F,Colorectal,Chemotherapy,24,2025-11-30,FR
+1049,51,F,Breast,Immunotherapy,15,2025-06-23,FR
+1050,68,F,Breast,Immunotherapy,11,2025-06-18,ES
+1051,48,M,Lung,Immunotherapy,24,2025-11-12,FR
+1052,60,M,Prostate,Targeted therapy,18,2025-04-04,FR
+1053,64,M,Prostate,Immunotherapy,18,2026-03-27,PT
+1054,92,F,Breast,Chemotherapy,15,2026-04-15,FR
+1055,46,F,Breast,Immunotherapy,20,2025-01-14,FR
+1056,80,M,Lung,Immunotherapy,13,2026-06-09,ES
+1057,64,F,Colorectal,Oral therapy,16,2025-01-13,ES
+1058,67,F,Colorectal,Immunotherapy,16,2025-09-05,ES
+1059,64,M,Colorectal,Immunotherapy,19,2025-12-27,FR
+1060,68,M,Hematology,Immunotherapy,23,2025-06-26,FR
+1061,61,F,Breast,Immunotherapy,8,2025-04-20,FR
+1062,80,M,Colorectal,Chemotherapy,18,2025-01-26,FR
+1063,57,F,Colorectal,Oral therapy,1,2026-01-28,FR
+1064,76,M,Lung,Oral therapy,14,2025-01-20,BE
+1065,55,F,Hematology,Immunotherapy,23,2025-09-19,ES
+1066,62,F,Breast,Immunotherapy,17,2025-08-01,FR
+1067,50,M,Prostate,Chemotherapy,7,2026-06-07,FR
+1068,68,F,Prostate,Immunotherapy,16,2026-05-18,ES
+1069,80,M,Hematology,Immunotherapy,9,2026-03-18,FR
+1070,62,F,Colorectal,Targeted therapy,11,2026-01-30,FR
+1071,60,M,Lung,Chemotherapy,6,2025-10-21,FR
+1072,49,M,Prostate,Targeted therapy,16,2025-07-08,ES
+1073,60,F,Prostate,Chemotherapy,5,2025-03-31,ES
+1074,43,M,Colorectal,Targeted therapy,12,2026-06-07,FR
+1075,52,F,Prostate,Immunotherapy,24,2025-07-27,FR
+1076,65,F,Breast,Chemotherapy,19,2025-08-20,ES
+1077,78,F,Colorectal,Immunotherapy,11,2025-03-18,FR
+1078,92,M,Hematology,Targeted therapy,25,2025-05-30,ES
+1079,55,M,Lung,Immunotherapy,1,2025-12-09,FR
+1080,80,M,Lung,Chemotherapy,24,2025-08-19,ES
+1081,65,M,Hematology,Immunotherapy,9,2025-11-13,IT
+1082,61,M,Prostate,Chemotherapy,21,2025-04-25,ES
+1083,68,F,Hematology,Immunotherapy,24,2025-02-14,FR
+1084,63,M,Lung,Immunotherapy,16,2026-04-24,ES
+1085,64,M,Hematology,Chemotherapy,16,2025-08-22,FR
+1086,58,F,Breast,Immunotherapy,19,2025-07-15,FR
+1087,46,M,Colorectal,Targeted therapy,6,2025-06-04,FR
+1088,44,F,Lung,Targeted therapy,5,2025-12-22,IT
+1089,70,F,Prostate,Chemotherapy,9,2025-11-01,FR
+1090,59,F,Hematology,Chemotherapy,12,2025-07-30,PT
+1091,55,F,Prostate,Immunotherapy,19,2026-05-18,FR
+1092,63,F,Colorectal,Chemotherapy,7,2026-05-02,FR
+1093,72,M,Lung,Immunotherapy,15,2025-04-18,FR
+1094,65,M,Colorectal,Chemotherapy,1,2025-12-13,ES
+1095,55,F,Colorectal,Chemotherapy,1,2026-06-07,FR
+1096,77,F,Breast,Targeted therapy,25,2025-09-21,FR
+1097,81,F,Colorectal,Chemotherapy,22,2025-01-17,FR
+1098,68,F,Hematology,Targeted therapy,22,2025-03-13,FR
+1099,74,M,Prostate,Chemotherapy,9,2025-12-27,FR
+1100,77,F,Prostate,Immunotherapy,13,2026-05-03,FR
+1101,76,M,Lung,Chemotherapy,17,2025-03-11,FR
+1102,70,M,Colorectal,Targeted therapy,7,2025-10-23,BE
+1103,70,M,Lung,Targeted therapy,19,2025-09-26,FR
+1104,69,M,Lung,Chemotherapy,18,2025-06-03,FR
+1105,49,F,Lung,Immunotherapy,11,2025-12-08,FR
+1106,71,M,Lung,Chemotherapy,11,2026-04-20,FR
+1107,46,M,Lung,Immunotherapy,8,2025-05-10,ES
+1108,53,M,Colorectal,Chemotherapy,21,2025-01-30,FR
+1109,78,M,Lung,Immunotherapy,25,2025-07-13,FR
+1110,73,M,Lung,Chemotherapy,25,2025-06-19,ES
+1111,80,M,Lung,Oral therapy,20,2026-01-28,FR
+1112,59,F,Colorectal,Immunotherapy,9,2025-10-17,IT
+1113,49,M,Lung,Immunotherapy,20,2025-01-10,BE
+1114,60,M,Lung,Chemotherapy,7,2025-07-03,FR
+1115,64,F,Colorectal,Chemotherapy,23,2026-02-01,FR
+1116,63,M,Lung,Chemotherapy,7,2025-09-15,FR
+1117,76,F,Hematology,Oral therapy,11,2025-10-31,FR
+1118,58,M,Lung,Targeted therapy,3,2025-05-23,FR
+1119,67,F,Lung,Chemotherapy,3,2025-06-22,FR
+1120,51,F,Breast,Targeted therapy,10,2025-03-12,FR
+1121,68,M,Colorectal,Immunotherapy,14,2025-02-14,FR
+1122,63,F,Breast,Chemotherapy,1,2025-01-20,FR
+1123,54,F,Hematology,Immunotherapy,22,2025-12-04,BE
+1124,60,F,Lung,Chemotherapy,3,2025-03-27,IT
+1125,60,F,Colorectal,Chemotherapy,25,2025-11-06,FR
+1126,59,M,Lung,Targeted therapy,7,2026-05-30,ES
+1127,84,M,Lung,Chemotherapy,10,2026-01-12,FR
+1128,61,F,Lung,Oral therapy,4,2025-11-07,ES
+1129,60,M,Colorectal,Targeted therapy,21,2025-03-05,FR
+1130,37,F,Lung,Targeted therapy,19,2025-09-22,IT
+1131,52,M,Hematology,Immunotherapy,2,2026-04-27,FR
+1132,59,F,Prostate,Oral therapy,3,2025-07-27,FR
+1133,54,F,Hematology,Chemotherapy,16,2026-03-23,BE
+1134,79,F,Breast,Immunotherapy,22,2026-01-18,FR
+1135,61,M,Prostate,Immunotherapy,3,2025-05-25,FR
+1136,78,F,Colorectal,Oral therapy,6,2025-03-18,ES
+1137,63,F,Colorectal,Chemotherapy,14,2025-01-10,ES
+1138,63,M,Hematology,Immunotherapy,3,2025-05-30,ES
+1139,61,M,Colorectal,Targeted therapy,8,2025-06-29,ES
+1140,63,F,Hematology,Chemotherapy,1,2025-12-21,ES
+1141,83,M,Prostate,Oral therapy,13,2025-11-06,FR
+1142,35,M,Lung,Chemotherapy,18,2025-09-16,ES
+1143,38,F,Colorectal,Chemotherapy,11,2026-01-26,ES
+1144,56,M,Lung,Immunotherapy,7,2026-02-20,PT
+1145,63,F,Hematology,Immunotherapy,11,2026-01-21,FR
+1146,71,M,Prostate,Chemotherapy,13,2026-04-30,FR
+1147,68,F,Breast,Chemotherapy,5,2025-07-14,ES
+1148,58,M,Lung,Chemotherapy,3,2026-03-21,FR
+1149,75,F,Breast,Targeted therapy,5,2025-08-16,FR
+1150,75,F,Lung,Oral therapy,25,2025-04-10,PT
+1151,65,M,Lung,Immunotherapy,19,2025-03-20,FR
+1152,74,F,Prostate,Chemotherapy,4,2025-02-19,FR
+1153,66,M,Colorectal,Immunotherapy,8,2026-06-01,FR
+1154,56,M,Prostate,Oral therapy,11,2025-04-02,FR
+1155,71,M,Lung,Targeted therapy,5,2026-03-28,ES
+1156,64,F,Colorectal,Chemotherapy,22,2026-02-28,FR
+1157,63,M,Lung,Chemotherapy,24,2025-08-26,FR
+1158,80,F,Hematology,Oral therapy,7,2026-05-09,FR
+1159,33,F,Breast,Oral therapy,1,2026-05-06,FR
+1160,45,M,Lung,Chemotherapy,7,2026-05-15,FR
+1161,48,M,Lung,Targeted therapy,15,2025-09-26,FR
+1162,58,F,Prostate,Chemotherapy,21,2025-06-11,FR
+1163,59,F,Breast,Chemotherapy,9,2025-01-24,FR
+1164,44,M,Colorectal,Targeted therapy,7,2026-03-30,FR
+1165,51,M,Prostate,Immunotherapy,7,2026-04-17,FR
+1166,52,F,Prostate,Immunotherapy,1,2025-10-17,FR
+1167,92,M,Lung,Oral therapy,1,2025-02-08,FR
+1168,84,F,Breast,Targeted therapy,11,2026-03-21,FR
+1169,58,F,Lung,Chemotherapy,16,2025-06-11,FR
+1170,58,M,Lung,Immunotherapy,1,2025-10-24,FR
+1171,49,M,Colorectal,Targeted therapy,6,2025-12-23,ES
+1172,40,F,Lung,Immunotherapy,23,2025-03-20,FR
+1173,61,F,Lung,Oral therapy,25,2025-02-03,ES
+1174,51,F,Breast,Targeted therapy,17,2025-02-12,ES
+1175,61,M,Colorectal,Chemotherapy,14,2026-06-02,FR
+1176,43,F,Breast,Chemotherapy,15,2026-06-01,FR
+1177,53,F,Colorectal,Targeted therapy,10,2025-08-19,FR
+1178,64,M,Lung,Oral therapy,6,2025-08-18,FR
+1179,67,F,Hematology,Chemotherapy,10,2025-08-08,FR
+1180,68,M,Colorectal,Chemotherapy,18,2025-07-09,FR
+1181,47,F,Breast,Targeted therapy,17,2025-10-21,PT
+1182,73,M,Lung,Chemotherapy,17,2025-07-12,FR
+1183,53,F,Lung,Chemotherapy,16,2025-11-29,ES
+1184,70,F,Breast,Oral therapy,2,2025-07-24,ES
+1185,62,F,Breast,Targeted therapy,16,2025-12-07,FR
+1186,46,M,Hematology,Oral therapy,23,2026-05-26,IT
+1187,59,M,Colorectal,Targeted therapy,17,2025-04-22,BE
+1188,67,F,Breast,Chemotherapy,15,2025-02-03,FR
+1189,70,F,Colorectal,Oral therapy,6,2025-10-12,FR
+1190,61,M,Lung,Chemotherapy,20,2025-03-06,FR
+1191,81,F,Hematology,Chemotherapy,12,2025-05-05,FR
+1192,75,F,Breast,Oral therapy,7,2026-03-03,FR
+1193,59,M,Prostate,Targeted therapy,13,2025-08-14,FR
+1194,72,F,Prostate,Oral therapy,4,2025-10-24,FR
+1195,86,F,Breast,Chemotherapy,24,2026-02-24,ES
+1196,86,F,Breast,Oral therapy,18,2025-03-11,FR
+1197,48,F,Lung,Immunotherapy,9,2025-09-16,FR
+1198,51,F,Hematology,Targeted therapy,20,2025-01-19,FR
+1199,80,M,Colorectal,Oral therapy,2,2025-09-27,ES
+1200,50,M,Colorectal,Chemotherapy,10,2025-05-02,ES
+1201,47,F,Prostate,Targeted therapy,17,2026-05-08,FR
+1202,57,M,Prostate,Immunotherapy,1,2025-05-21,ES
+1203,68,F,Lung,Targeted therapy,18,2025-04-19,FR
+1204,61,M,Colorectal,Oral therapy,21,2025-01-08,ES
+1205,55,F,Prostate,Targeted therapy,15,2025-03-13,FR
+1206,54,M,Lung,Chemotherapy,6,2025-04-27,FR
+1207,54,F,Hematology,Chemotherapy,19,2025-05-04,ES
+1208,52,F,Breast,Oral therapy,9,2026-02-03,PT
+1209,90,F,Breast,Oral therapy,19,2026-04-25,ES
+1210,66,F,Prostate,Oral therapy,16,2026-04-07,FR
+1211,73,F,Lung,Chemotherapy,3,2026-06-01,ES
+1212,57,M,Lung,Chemotherapy,3,2026-05-01,FR
+1213,60,M,Lung,Targeted therapy,1,2025-09-03,ES
+1214,54,F,Colorectal,Targeted therapy,2,2025-07-30,PT
+1215,31,M,Prostate,Chemotherapy,8,2025-12-17,FR
+1216,46,M,Lung,Immunotherapy,1,2025-06-22,FR
+1217,41,M,Lung,Chemotherapy,24,2025-11-22,FR
+1218,36,M,Lung,Immunotherapy,23,2026-06-24,FR
+1219,48,M,Hematology,Chemotherapy,5,2025-04-17,FR
+1220,78,F,Breast,Chemotherapy,8,2026-02-20,FR
+1221,62,M,Hematology,Chemotherapy,19,2026-05-21,FR
+1222,78,M,Hematology,Oral therapy,17,2025-10-18,FR
+1223,67,F,Breast,Targeted therapy,15,2025-07-12,FR
+1224,72,F,Prostate,Oral therapy,25,2025-05-18,ES
+1225,52,F,Colorectal,Immunotherapy,16,2025-04-01,FR
+1226,69,M,Colorectal,Immunotherapy,17,2025-06-23,FR
+1227,71,F,Lung,Chemotherapy,13,2026-02-08,ES
+1228,56,M,Prostate,Immunotherapy,14,2025-10-06,BE
+1229,69,M,Prostate,Chemotherapy,8,2025-04-30,FR
+1230,69,M,Prostate,Targeted therapy,14,2025-10-20,FR
+1231,56,F,Hematology,Targeted therapy,23,2026-03-13,FR
+1232,49,M,Lung,Oral therapy,10,2025-01-08,BE
+1233,48,M,Prostate,Chemotherapy,4,2025-01-12,ES
+1234,64,F,Hematology,Immunotherapy,15,2026-06-03,ES
+1235,66,M,Lung,Chemotherapy,20,2026-02-09,ES
+1236,53,F,Breast,Chemotherapy,24,2025-11-07,FR
+1237,63,M,Lung,Targeted therapy,14,2026-05-05,FR
+1238,69,F,Hematology,Immunotherapy,20,2025-11-15,ES
+1239,70,F,Breast,Targeted therapy,7,2025-10-09,PT
+1240,81,F,Prostate,Chemotherapy,11,2025-04-25,FR
+1241,78,F,Breast,Oral therapy,11,2026-03-14,FR
+1242,50,F,Lung,Oral therapy,9,2026-02-18,FR
+1243,83,M,Colorectal,Immunotherapy,18,2025-06-09,BE
+1244,56,F,Breast,Oral therapy,23,2026-02-03,FR
+1245,75,F,Hematology,Chemotherapy,9,2026-01-28,ES
+1246,63,M,Lung,Targeted therapy,4,2025-02-21,FR
+1247,58,M,Hematology,Oral therapy,21,2025-03-28,ES
+1248,41,F,Breast,Targeted therapy,22,2025-11-18,ES
+1249,60,M,Hematology,Targeted therapy,24,2025-12-03,FR
+1250,44,F,Colorectal,Immunotherapy,7,2025-12-22,PT
+1251,74,M,Lung,Targeted therapy,18,2025-07-21,IT
+1252,81,F,Breast,Targeted therapy,18,2026-03-28,PT
+1253,53,M,Lung,Chemotherapy,20,2025-08-29,FR
+1254,66,M,Colorectal,Chemotherapy,21,2025-04-22,ES
+1255,54,M,Prostate,Targeted therapy,24,2025-03-04,FR
+1256,55,M,Lung,Immunotherapy,12,2026-04-19,FR
+1257,72,M,Lung,Immunotherapy,2,2026-01-17,FR
+1258,62,F,Colorectal,Oral therapy,5,2025-09-07,ES
+1259,83,M,Colorectal,Targeted therapy,23,2025-04-24,FR
+1260,57,M,Colorectal,Chemotherapy,22,2025-02-22,FR
+1261,74,M,Lung,Immunotherapy,1,2025-03-24,FR
+1262,64,F,Prostate,Immunotherapy,10,2025-02-27,FR
+1263,72,F,Hematology,Targeted therapy,7,2025-10-13,FR
+1264,57,M,Lung,Immunotherapy,9,2025-04-17,FR
+1265,62,F,Breast,Immunotherapy,16,2025-03-11,ES
+1266,61,F,Breast,Targeted therapy,13,2025-06-02,FR
+1267,52,F,Colorectal,Targeted therapy,13,2026-01-13,FR
+1268,70,M,Lung,Targeted therapy,11,2025-09-26,ES
+1269,70,F,Hematology,Chemotherapy,17,2025-03-25,IT
+1270,70,F,Colorectal,Targeted therapy,18,2026-02-09,IT
+1271,81,F,Colorectal,Immunotherapy,2,2025-09-22,PT
+1272,80,M,Prostate,Chemotherapy,4,2025-04-11,BE
+1273,58,M,Lung,Targeted therapy,9,2026-01-09,FR
+1274,67,F,Prostate,Targeted therapy,11,2026-06-21,BE
+1275,55,F,Breast,Immunotherapy,25,2025-10-19,IT
+1276,63,M,Colorectal,Targeted therapy,23,2025-03-29,FR
+1277,55,F,Hematology,Chemotherapy,17,2025-06-17,PT
+1278,82,M,Prostate,Chemotherapy,1,2025-11-20,ES
+1279,67,F,Hematology,Chemotherapy,3,2026-06-24,ES
+1280,60,M,Lung,Immunotherapy,12,2026-05-17,IT
+1281,77,F,Prostate,Targeted therapy,15,2026-05-19,FR
+1282,36,M,Colorectal,Targeted therapy,17,2026-03-26,FR
+1283,38,F,Colorectal,Targeted therapy,4,2025-11-07,ES
+1284,72,M,Lung,Chemotherapy,23,2025-12-16,ES
+1285,63,M,Lung,Chemotherapy,13,2026-02-01,PT
+1286,66,M,Colorectal,Chemotherapy,15,2026-01-22,PT
+1287,47,F,Breast,Targeted therapy,1,2025-12-11,ES
+1288,62,F,Prostate,Chemotherapy,21,2025-03-14,BE
+1289,87,M,Prostate,Immunotherapy,14,2026-04-21,FR
+1290,72,M,Hematology,Targeted therapy,6,2025-01-06,BE
+1291,65,F,Breast,Targeted therapy,8,2025-08-19,FR
+1292,57,F,Hematology,Chemotherapy,9,2025-08-23,FR
+1293,58,F,Breast,Chemotherapy,1,2026-06-22,FR
+1294,37,M,Lung,Targeted therapy,24,2025-02-18,FR
+1295,66,M,Prostate,Immunotherapy,21,2025-09-14,FR
+1296,73,M,Lung,Chemotherapy,23,2025-07-13,FR
+1297,44,M,Lung,Oral therapy,9,2025-02-22,ES
+1298,55,F,Breast,Immunotherapy,14,2025-05-01,ES
+1299,49,F,Colorectal,Immunotherapy,12,2025-08-16,FR
+1300,51,F,Prostate,Chemotherapy,12,2026-05-10,ES
+1301,63,M,Lung,Chemotherapy,15,2025-07-29,FR
+1302,37,F,Breast,Chemotherapy,12,2026-04-21,FR
+1303,70,F,Colorectal,Chemotherapy,20,2026-02-01,FR
+1304,72,F,Breast,Immunotherapy,2,2026-03-19,FR
+1305,59,F,Prostate,Immunotherapy,5,2026-04-07,ES
+1306,33,M,Hematology,Oral therapy,23,2026-01-21,FR
+1307,51,F,Prostate,Oral therapy,23,2026-02-01,PT
+1308,77,F,Hematology,Chemotherapy,21,2025-03-25,FR
+1309,29,M,Colorectal,Chemotherapy,10,2026-01-23,ES
+1310,58,F,Prostate,Targeted therapy,12,2025-01-27,BE
+1311,48,F,Breast,Oral therapy,1,2026-02-03,FR
+1312,72,F,Breast,Oral therapy,7,2025-12-20,FR
+1313,54,M,Colorectal,Chemotherapy,19,2026-02-13,FR
+1314,67,F,Breast,Chemotherapy,9,2025-12-13,FR
+1315,69,M,Hematology,Chemotherapy,13,2025-07-19,FR
+1316,85,M,Colorectal,Targeted therapy,4,2025-07-19,FR
+1317,60,M,Hematology,Immunotherapy,13,2025-11-18,IT
+1318,67,F,Lung,Immunotherapy,19,2025-09-13,BE
+1319,45,M,Lung,Immunotherapy,15,2025-07-03,FR
+1320,77,F,Prostate,Chemotherapy,14,2025-09-22,FR
+1321,53,F,Breast,Immunotherapy,23,2025-10-17,FR
+1322,56,F,Colorectal,Chemotherapy,6,2025-05-10,FR
+1323,62,F,Colorectal,Immunotherapy,8,2025-12-11,PT
+1324,44,F,Hematology,Targeted therapy,16,2025-06-19,FR
+1325,65,F,Prostate,Targeted therapy,13,2025-05-25,FR
+1326,74,F,Breast,Chemotherapy,25,2025-08-14,FR
+1327,66,F,Lung,Targeted therapy,2,2025-02-25,FR
+1328,43,M,Colorectal,Targeted therapy,4,2025-11-22,FR
+1329,61,M,Lung,Chemotherapy,9,2026-02-01,FR
+1330,71,F,Lung,Chemotherapy,12,2026-06-01,ES
+1331,40,M,Lung,Immunotherapy,23,2025-06-03,FR
+1332,50,F,Breast,Chemotherapy,13,2025-10-18,PT
+1333,73,F,Colorectal,Chemotherapy,11,2025-09-29,FR
+1334,66,F,Breast,Chemotherapy,5,2026-01-30,ES
+1335,67,F,Colorectal,Chemotherapy,11,2025-12-04,FR
+1336,85,F,Breast,Immunotherapy,14,2026-03-12,FR
+1337,68,F,Prostate,Immunotherapy,15,2026-04-05,PT
+1338,70,F,Breast,Chemotherapy,16,2025-03-03,ES
+1339,92,F,Hematology,Targeted therapy,11,2025-07-11,FR
+1340,60,F,Breast,Chemotherapy,4,2025-12-19,FR
+1341,53,F,Colorectal,Chemotherapy,4,2025-10-21,ES
+1342,68,F,Lung,Chemotherapy,4,2025-09-18,IT
+1343,68,F,Breast,Targeted therapy,16,2025-04-04,ES
+1344,56,F,Lung,Oral therapy,22,2025-11-06,FR
+1345,50,F,Prostate,Immunotherapy,23,2026-02-04,FR
+1346,90,F,Hematology,Chemotherapy,8,2025-01-21,FR
+1347,66,F,Lung,Chemotherapy,2,2025-11-16,FR
+1348,54,M,Lung,Chemotherapy,16,2026-05-05,FR
+1349,73,F,Prostate,Targeted therapy,1,2025-11-06,ES
+1350,61,F,Colorectal,Chemotherapy,16,2026-05-30,FR
+1351,59,F,Breast,Oral therapy,10,2025-07-10,ES
+1352,69,M,Prostate,Immunotherapy,21,2025-01-02,ES
+1353,47,M,Colorectal,Immunotherapy,16,2026-01-04,ES
+1354,67,M,Colorectal,Targeted therapy,19,2025-04-25,FR
+1355,85,M,Lung,Chemotherapy,11,2025-01-06,FR
+1356,68,F,Lung,Targeted therapy,22,2025-04-08,FR
+1357,58,M,Lung,Chemotherapy,14,2026-05-20,FR
+1358,56,F,Prostate,Targeted therapy,16,2026-02-26,FR
+1359,58,M,Lung,Immunotherapy,10,2025-05-29,FR
+1360,59,F,Prostate,Chemotherapy,12,2025-11-19,FR
+1361,58,F,Prostate,Targeted therapy,22,2025-07-03,FR
+1362,73,M,Prostate,Chemotherapy,10,2025-04-06,IT
+1363,42,F,Breast,Chemotherapy,1,2026-06-18,ES
+1364,73,M,Lung,Targeted therapy,10,2026-03-16,FR
+1365,58,F,Lung,Immunotherapy,10,2025-07-16,IT
+1366,67,M,Colorectal,Oral therapy,11,2025-07-10,FR
+1367,49,M,Hematology,Immunotherapy,2,2026-03-17,FR
+1368,78,F,Lung,Immunotherapy,4,2025-09-06,PT
+1369,77,M,Hematology,Chemotherapy,9,2025-07-23,FR
+1370,74,M,Lung,Chemotherapy,11,2025-07-29,FR
+1371,44,M,Lung,Oral therapy,1,2025-08-30,FR
+1372,72,F,Breast,Chemotherapy,10,2025-10-09,FR
+1373,67,F,Prostate,Immunotherapy,9,2025-01-22,ES
+1374,43,M,Lung,Chemotherapy,1,2025-09-17,FR
+1375,62,F,Breast,Chemotherapy,7,2025-08-26,FR
+1376,67,F,Prostate,Immunotherapy,7,2025-05-29,FR
+1377,69,F,Colorectal,Targeted therapy,4,2025-07-11,FR
+1378,65,M,Lung,Targeted therapy,19,2025-08-18,FR
+1379,66,F,Breast,Oral therapy,2,2025-07-17,PT
+1380,80,M,Colorectal,Chemotherapy,15,2026-05-06,ES
+1381,77,M,Lung,Immunotherapy,17,2025-10-13,FR
+1382,28,F,Breast,Chemotherapy,21,2025-09-29,ES
+1383,59,F,Colorectal,Targeted therapy,14,2025-05-22,FR
+1384,61,M,Lung,Chemotherapy,14,2026-05-10,FR
+1385,41,F,Colorectal,Immunotherapy,20,2025-01-13,FR
+1386,64,M,Lung,Chemotherapy,22,2025-10-25,FR
+1387,77,M,Lung,Targeted therapy,6,2025-04-02,ES
+1388,49,M,Lung,Targeted therapy,20,2026-02-20,BE
+1389,67,F,Breast,Oral therapy,12,2025-07-24,FR
+1390,52,M,Lung,Chemotherapy,3,2025-06-08,FR
+1391,54,M,Lung,Oral therapy,16,2025-02-01,ES
+1392,80,F,Hematology,Chemotherapy,25,2026-03-03,FR
+1393,56,M,Prostate,Chemotherapy,4,2025-08-03,FR
+1394,68,M,Lung,Chemotherapy,1,2025-05-23,BE
+1395,40,M,Colorectal,Chemotherapy,23,2026-04-01,PT
+1396,85,F,Colorectal,Immunotherapy,15,2025-01-11,BE
+1397,70,F,Prostate,Chemotherapy,6,2025-09-11,FR
+1398,60,F,Breast,Chemotherapy,20,2025-03-28,FR
+1399,69,F,Breast,Targeted therapy,10,2025-03-10,FR
+1400,46,F,Lung,Targeted therapy,9,2025-01-12,IT
+1401,77,M,Lung,Targeted therapy,8,2025-04-12,FR
+1402,59,F,Lung,Immunotherapy,15,2026-05-27,FR
+1403,60,M,Hematology,Chemotherapy,4,2025-08-29,FR
+1404,57,F,Hematology,Targeted therapy,10,2026-06-24,ES
+1405,56,F,Breast,Chemotherapy,8,2025-05-25,ES
+1406,71,F,Lung,Chemotherapy,2,2026-02-16,ES
+1407,66,F,Lung,Chemotherapy,20,2025-02-18,FR
+1408,70,M,Lung,Targeted therapy,1,2025-02-28,ES
+1409,62,M,Colorectal,Chemotherapy,24,2025-01-09,FR
+1410,69,M,Lung,Targeted therapy,3,2026-05-01,FR
+1411,57,F,Prostate,Chemotherapy,9,2025-12-29,FR
+1412,89,M,Hematology,Immunotherapy,3,2026-02-06,FR
+1413,44,F,Colorectal,Immunotherapy,10,2026-05-16,FR
+1414,78,M,Colorectal,Chemotherapy,16,2025-06-29,BE
+1415,79,F,Colorectal,Immunotherapy,3,2026-01-26,FR
+1416,52,F,Lung,Immunotherapy,14,2025-09-29,FR
+1417,89,F,Breast,Immunotherapy,20,2025-10-21,ES
+1418,74,F,Colorectal,Chemotherapy,12,2025-12-24,ES
+1419,74,F,Breast,Targeted therapy,3,2025-09-11,FR
+1420,63,M,Prostate,Chemotherapy,18,2025-01-13,ES
+1421,60,M,Lung,Chemotherapy,5,2025-02-10,FR
+1422,60,M,Lung,Chemotherapy,1,2025-09-28,FR
+1423,67,F,Lung,Immunotherapy,11,2025-11-04,ES
+1424,79,M,Hematology,Chemotherapy,7,2026-01-31,FR
+1425,65,F,Breast,Targeted therapy,1,2025-11-05,FR
+1426,52,F,Breast,Chemotherapy,20,2025-04-12,FR
+1427,72,F,Breast,Targeted therapy,15,2025-07-18,FR
+1428,74,F,Colorectal,Chemotherapy,23,2025-08-28,FR
+1429,70,M,Hematology,Immunotherapy,13,2026-06-16,IT
+1430,71,F,Breast,Targeted therapy,11,2025-10-15,FR
+1431,59,F,Hematology,Chemotherapy,22,2025-12-09,PT
+1432,51,M,Lung,Chemotherapy,3,2026-02-02,FR
+1433,52,F,Colorectal,Immunotherapy,10,2025-07-15,PT
+1434,43,M,Lung,Oral therapy,20,2026-06-05,FR
+1435,65,F,Lung,Oral therapy,8,2025-12-31,FR
+1436,61,M,Colorectal,Chemotherapy,23,2026-04-04,FR
+1437,57,M,Colorectal,Targeted therapy,8,2026-02-09,FR
+1438,27,M,Lung,Chemotherapy,11,2025-12-02,IT
+1439,48,M,Prostate,Chemotherapy,23,2025-01-17,ES
+1440,76,M,Hematology,Targeted therapy,7,2025-11-12,ES
+1441,55,M,Lung,Immunotherapy,25,2025-03-11,FR
+1442,67,F,Colorectal,Immunotherapy,2,2025-11-22,FR
+1443,46,F,Prostate,Targeted therapy,7,2026-01-14,ES
+1444,80,M,Lung,Chemotherapy,15,2025-10-22,PT
+1445,61,F,Hematology,Targeted therapy,15,2025-06-16,FR
+1446,66,F,Breast,Chemotherapy,23,2025-02-02,ES
+1447,90,F,Prostate,Chemotherapy,24,2025-12-29,FR
+1448,81,F,Breast,Chemotherapy,17,2026-01-13,BE
+1449,59,F,Breast,Oral therapy,17,2025-09-16,FR
+1450,55,M,Colorectal,Immunotherapy,8,2026-01-22,FR
+1451,59,M,Colorectal,Chemotherapy,21,2026-02-25,IT
+1452,69,M,Hematology,Targeted therapy,17,2025-10-04,FR
+1453,61,F,Hematology,Oral therapy,1,2025-01-26,FR
+1454,58,F,Breast,Oral therapy,21,2026-04-16,FR
+1455,80,M,Lung,Immunotherapy,9,2025-09-10,FR
+1456,61,F,Lung,Chemotherapy,12,2025-12-30,IT
+1457,90,M,Lung,Immunotherapy,13,2026-05-07,PT
+1458,64,F,Lung,Targeted therapy,21,2025-07-15,FR
+1459,84,M,Hematology,Oral therapy,7,2025-12-02,BE
+1460,67,F,Prostate,Targeted therapy,10,2025-01-11,ES
+1461,74,M,Lung,Immunotherapy,1,2026-04-23,PT
+1462,54,M,Lung,Chemotherapy,9,2025-02-01,FR
+1463,52,F,Colorectal,Immunotherapy,3,2025-10-20,FR
+1464,68,M,Lung,Chemotherapy,15,2025-07-09,FR
+1465,74,F,Breast,Chemotherapy,23,2025-01-20,FR
+1466,63,M,Lung,Immunotherapy,12,2025-09-07,ES
+1467,47,M,Lung,Targeted therapy,23,2026-05-21,FR
+1468,46,F,Breast,Oral therapy,25,2025-04-01,FR
+1469,45,F,Prostate,Targeted therapy,2,2025-06-07,ES
+1470,41,M,Lung,Oral therapy,13,2025-04-13,FR
+1471,64,F,Colorectal,Targeted therapy,14,2025-03-09,FR
+1472,76,M,Colorectal,Targeted therapy,10,2025-05-05,ES
+1473,62,M,Hematology,Chemotherapy,21,2025-11-05,IT
+1474,35,M,Lung,Immunotherapy,10,2026-02-26,FR
+1475,60,F,Breast,Chemotherapy,2,2026-01-08,BE
+1476,61,M,Lung,Chemotherapy,14,2026-02-21,PT
+1477,88,M,Lung,Chemotherapy,6,2026-01-22,ES
+1478,45,F,Breast,Targeted therapy,9,2025-07-26,FR
+1479,58,F,Prostate,Targeted therapy,13,2026-05-02,ES
+1480,83,F,Breast,Oral therapy,19,2025-04-04,PT
+1481,68,F,Breast,Oral therapy,7,2026-01-13,FR
+1482,69,M,Lung,Oral therapy,10,2025-03-01,BE
+1483,64,F,Prostate,Chemotherapy,2,2026-02-18,IT
+1484,66,M,Hematology,Oral therapy,10,2025-02-17,FR
+1485,72,F,Prostate,Targeted therapy,15,2025-04-27,ES
+1486,53,F,Colorectal,Oral therapy,16,2025-07-31,FR
+1487,73,F,Prostate,Chemotherapy,8,2026-01-11,ES
+1488,46,M,Colorectal,Chemotherapy,2,2025-01-25,PT
+1489,66,M,Lung,Oral therapy,15,2025-05-19,FR
+1490,65,F,Colorectal,Chemotherapy,17,2025-06-30,FR
+1491,55,M,Prostate,Chemotherapy,3,2026-01-30,FR
+1492,62,F,Lung,Immunotherapy,13,2026-06-04,IT
+1493,55,F,Colorectal,Chemotherapy,3,2025-11-28,FR
+1494,50,F,Lung,Chemotherapy,12,2025-10-02,IT
+1495,58,M,Colorectal,Oral therapy,17,2025-07-01,FR
+1496,49,M,Lung,Oral therapy,18,2026-03-21,FR
+1497,66,M,Colorectal,Oral therapy,18,2025-02-27,IT
+1498,49,F,Hematology,Chemotherapy,19,2025-03-11,FR
+1499,71,F,Breast,Chemotherapy,7,2025-04-19,FR
+1500,48,M,Lung,Immunotherapy,22,2025-05-25,FR

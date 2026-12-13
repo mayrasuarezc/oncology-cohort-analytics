@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # oncology-cohort-analytics
 
 `cureety_demo.duckdb` is **not** committed — it is rebuilt by running `pipeline.py`.
@@ -109,3 +110,31 @@ python -m streamlit run app.py
 
 ![Uploading image.png…]()
 
+=======
+# Oncology Remote Monitoring Analytics (synthetic data)
+
+End-to-end analytics project: data model, quality checks, KPIs, survival analysis, dashboards.
+**All data is synthetic** (1,500 fictional patients); no real patient data is used and results are not clinical findings.
+
+## Run
+```
+pip install -r requirements.txt
+python pipeline.py            # load, quality checks, KPI tables
+python survival_analysis.py   # Kaplan-Meier + Cox
+streamlit run app.py          # dashboards
+```
+## Data dictionary
+- patients: demographics, cancer type, treatment, hospital, enrolment date
+- symptom_reports: weekly scores 0-4 (nausea, fatigue, pain, fever, diarrhea)
+- alerts: level (moderate/severe), hours_to_acknowledge
+- hospitalizations: admission date, length of stay
+
+## Methodology
+- Quality checks: duplicates, out-of-range scores, missing values, dates before enrolment, orphan keys.
+- KPIs: alert response (median, % within 24h), hospitalization rate by treatment, weekly engagement.
+- Cohort: age >= 40 with follow-up. Event: first severe alert; censored at last report.
+- Model: Cox proportional hazards (age, sex, cancer type, treatment).
+
+## Limitations
+Synthetic, randomly generated: associations reflect the generator, not biology. Proportional-hazards assumption not tested.
+>>>>>>> b6b7933 (Subiendo scripts, datos y dashboard)

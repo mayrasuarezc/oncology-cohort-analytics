@@ -1,0 +1,6 @@
+duckdb
+pandas
+lifelines
+matplotlib
+streamlit
+plotly
