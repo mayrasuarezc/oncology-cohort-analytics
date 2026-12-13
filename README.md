@@ -83,6 +83,7 @@ Run with `python -m streamlit run app.py`. The dashboard has four sections:
 )
 ![research](<img width="1233" height="552" alt="image" src="https://github.com/user-attachments/assets/3136710b-b046-4f38-b3fc-e8632f011465" />
 )
+<img width="1233" height="552" alt="image" src="https://github.com/user-attachments/assets/3760d7c4-0e67-4f1e-b027-eb81738e6f62" />
 
 ---
 
