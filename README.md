@@ -44,6 +44,7 @@
 
 Model: `lifelines` CoxPHFitter on follow-up time with treatment, age, and cancer type
 as covariates.
+<img width="419" height="340" alt="image" src="https://github.com/user-attachments/assets/cdff9fa5-ce18-45d1-acfd-93fd5692f59f" />
 
 ### Headline results
 
