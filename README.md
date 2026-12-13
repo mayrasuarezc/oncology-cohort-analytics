@@ -90,7 +90,8 @@ Requires **Python 3.10+**.
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/oncology-monitoring-analytics.git
+git clone git clone https://github.com/mayrasuarezc/oncology-cohort-analytics.git
+
 cd oncology-monitoring-analytics
 
 # 2. Install dependencies
