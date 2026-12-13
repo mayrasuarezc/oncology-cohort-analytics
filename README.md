@@ -79,8 +79,10 @@ Run with `python -m streamlit run app.py`. The dashboard has four sections:
 - Heatmap of mean symptom scores by treatment
 - Symptom trajectories over time
 
-![dashboard](screenshot_product.png)
-![research](screenshot_research.png)
+![dashboard](<img width="1228" height="661" alt="image" src="https://github.com/user-attachments/assets/b3c49cc6-73cc-4a1f-be53-78c76a16af7b" />
+)
+![research](<img width="1233" height="552" alt="image" src="https://github.com/user-attachments/assets/3136710b-b046-4f38-b3fc-e8632f011465" />
+)
 
 ---
 
@@ -104,3 +106,7 @@ python survival_analysis.py
 
 # 5. Launch the dashboard
 python -m streamlit run app.py
+
+
+![Uploading image.png…]()
+
