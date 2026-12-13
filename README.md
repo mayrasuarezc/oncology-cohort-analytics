@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # oncology-cohort-analytics
 
 `cureety_demo.duckdb` is **not** committed — it is rebuilt by running `pipeline.py`.
