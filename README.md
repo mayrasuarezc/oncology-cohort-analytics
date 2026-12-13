@@ -79,10 +79,7 @@ Run with `python -m streamlit run app.py`. The dashboard has four sections:
 - Heatmap of mean symptom scores by treatment
 - Symptom trajectories over time
 
-![dashboard](<img width="1228" height="661" alt="image" src="https://github.com/user-attachments/assets/b3c49cc6-73cc-4a1f-be53-78c76a16af7b" />
-)
-![research](<img width="1233" height="552" alt="image" src="https://github.com/user-attachments/assets/3136710b-b046-4f38-b3fc-e8632f011465" />
-)
+<img width="1228" height="661" alt="image" src="https://github.com/user-attachments/assets/b3c49cc6-73cc-4a1f-be53-78c76a16af7b" />
 <img width="1233" height="552" alt="image" src="https://github.com/user-attachments/assets/3760d7c4-0e67-4f1e-b027-eb81738e6f62" />
 
 ---
